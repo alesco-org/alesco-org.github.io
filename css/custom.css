@@ -218,3 +218,239 @@ div.main-alert a h2 {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+/* Blog */
+
+/* Keeps the eight menu items on one row on tablets */
+@media (min-width: 768px) and (max-width: 991px) {
+  .navbar-default .navbar-nav > li > a > span {
+    padding: 0 12px;
+  }
+}
+
+.blogGrid {
+  display: flex;
+  flex-wrap: wrap;
+}
+.blogGrid:before, .blogGrid:after {
+  display: none;
+}
+.blogGrid > .blogCard {
+  display: flex;
+}
+.blogCard .thumbnailContent {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.blogCard .caption {
+  flex-grow: 1;
+}
+.blogCard h3, .blogCard h3 a {
+  text-transform: none;
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.blogCover {
+  display: block;
+  position: relative;
+  padding-top: 52.5%;
+  overflow: hidden;
+  border-radius: 9px 9px 0 0;
+}
+.blogCover img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blogIntro {
+  font-size: 16px;
+  max-width: 760px;
+  margin: 0 auto 40px auto;
+}
+
+.blogPost .singleBlog h1 {
+  font-family: 'Dosis', sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 10px 0 15px 0;
+}
+.blogPost .singleBlog .blogInfo {
+  margin-bottom: 25px !important;
+}
+.blogContent {
+  font-size: 16px;
+  line-height: 1.75;
+}
+.blogPost .singleBlog .blogContent p, .blogPost .singleBlog .blogContent li {
+  font-size: 16px;
+  line-height: 1.75;
+}
+.blogContent p {
+  margin-bottom: 18px !important;
+}
+.blogContent h2, .blogContent h3 {
+  font-family: 'Dosis', sans-serif;
+  font-weight: 700;
+  color: #ea7066;
+  margin: 30px 0 12px 0;
+  white-space: normal;
+  text-transform: none;
+}
+.blogContent h2 {
+  font-size: 26px;
+}
+.blogContent h3 {
+  font-size: 21px;
+}
+.blogContent ul, .blogContent ol {
+  margin: 0 0 18px 0;
+  padding-left: 22px;
+}
+.blogContent li {
+  list-style: disc;
+  margin-bottom: 6px;
+}
+.blogContent ol li {
+  list-style: decimal;
+}
+.blogContent img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px auto;
+  border-radius: 9px;
+}
+.blogContent blockquote {
+  border-left: 5px solid #a597e7;
+  background-color: #f7f5fd;
+  border-radius: 0 9px 9px 0;
+  font-size: 17px;
+  font-style: italic;
+  margin: 20px 0;
+}
+.blogContent a {
+  text-decoration: underline;
+}
+.blogPost .thumbnailContent, .blogCard .thumbnailContent {
+  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.08);
+}
+.blogPost .thumbnailContent .caption, .blogCard .thumbnailContent .caption {
+  background-color: #ffffff;
+}
+
+.blogAuthorAvatar, .thumbnail img.blogAuthorAvatar {
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.blogAuthor {
+  display: flex;
+  align-items: center;
+  border-top: 1px dashed #e3e3e3;
+  margin: 35px 0 25px 0;
+  padding-top: 25px;
+}
+.blogAuthorPhoto, .thumbnail img.blogAuthorPhoto {
+  border-radius: 50%;
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border: 4px solid;
+  margin-right: 18px;
+  flex-shrink: 0;
+}
+.blogAuthorLabel {
+  display: block;
+  font-size: 13px;
+  color: #999999;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.blogAuthor strong {
+  display: block;
+  font-family: 'Dosis', sans-serif;
+  font-size: 22px;
+  line-height: 1.3;
+}
+.blogAuthorRole {
+  display: block;
+  font-size: 14px;
+}
+.blogFollow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.blogFollow > span {
+  color: #999999;
+  margin-right: 12px;
+}
+.blogFollow .socailLink.list-inline {
+  margin: 0;
+}
+.blogOthersTitle {
+  margin-top: 30px;
+}
+
+.blogDraftBanner {
+  background-color: #f0c24b;
+  color: #202020;
+  padding: 12px 0;
+  font-size: 15px;
+}
+.blogDraftBanner .blogDraftBuild {
+  display: block;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.whiteSection.homeBlog {
+  padding-top: 0;
+}
+@media (min-width: 768px) {
+  .whiteSection.homeBlog {
+    margin-top: -85px;
+  }
+}
+.homeBlogHighlight .blogCover {
+  border-radius: 9px;
+}
+.homeBlogHighlight .schoolInfo h2 {
+  text-transform: none;
+  margin-top: 15px;
+}
+.homeBlogHighlight .schoolInfo h2 a {
+  color: inherit;
+}
+.homeBlogLabel {
+  display: inline-block;
+  color: #ffffff;
+  font-family: 'Dosis', sans-serif;
+  font-weight: 700;
+  padding: 3px 12px;
+  border-radius: 13px;
+}
+.homeBlogMeta {
+  color: #999999;
+  margin-bottom: 15px;
+}
+.homeBlogAll {
+  margin-left: 10px;
+}
+@media (max-width: 767px) {
+  .homeBlogHighlight .schoolInfo {
+    margin-top: 20px;
+  }
+}
