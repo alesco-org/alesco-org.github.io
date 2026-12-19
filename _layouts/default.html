@@ -1,13 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.lang }}">
 <head>
 
   <!-- SITE TITTLE -->
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page.title %}
-  <title>{% t page.title %} - {{site.title}}</title>
+  {% if page.collection == "posts" %}
+  {% assign page_title = page.title %}
+  {% elsif page.title %}
+  {% capture page_title %}{% t page.title %}{% endcapture %}
+  {% endif %}
+  {% if page_title %}
+  <title>{{ page_title }} - {{site.title}}</title>
   {% else %}
   <title>{{site.title}}</title>
   {% endif %}
@@ -38,6 +43,18 @@
 
   <!-- Icons -->
   <link rel="shortcut icon" href="{{ site.baseurl_root }}/img/favicon.png?version={{site.version}}">
+
+  {% if page.draft %}
+  <meta name="robots" content="noindex, nofollow">
+  {% endif %}
+  {% if page.collection == "posts" %}
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:image" content="{{ site.baseurl_root }}{{ page.image }}">
+  <meta property="og:url" content="{{ site.baseurl }}{{ page.url }}">
+  {% endif %}
 
   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
   <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -147,18 +164,24 @@
                   <i class="fa fa-image bg-color-2" aria-hidden="true"></i> <span>{% t global.photo %}</span></a>
               </li>
 
+              <li class="{% if page.id=='blog' or page.group.id=='blog' %}active{% endif %} singleDrop color-3">
+                <a href="{% tl blog %}" role="button" aria-haspopup="true" aria-expanded="false">
+                  <i class="fa fa-pencil bg-color-3" aria-hidden="true"></i> <span>{% t global.blog %}</span></a>
+              </li>
+
               <li class="{% if page.id=='galleria' %}active{% endif %} singleDrop color-1">
                 <a href="{% tl contatti %}" role="button" aria-haspopup="true" aria-expanded="false">
                   <i class="fa fa-envelope bg-color-1" aria-hidden="true"></i> <span>{% t global.contacts %}</span></a>
               </li>
 
               <li class="singleDrop color-6">
+                {% if page.collection == "posts" or page.id == "blog" %}{% assign lang_path = page.url %}{% else %}{% assign lang_path = "/" %}{% endif %}
                 {% if site.lang == "it" %}
-                  <a href="{{ site.baseurl_root }}/en" role="button" aria-haspopup="true" aria-expanded="false">
+                  <a href="{{ site.baseurl_root }}/en{{ lang_path }}" role="button" aria-haspopup="true" aria-expanded="false">
                     <i class="fa fa-globe bg-color-6" aria-hidden="true"></i> <span>English</span>
                   </a>
                 {% else %}
-                  <a href="{{ site.baseurl_root }}/" role="button" aria-haspopup="true" aria-expanded="false">
+                  <a href="{{ site.baseurl_root }}{{ lang_path }}" role="button" aria-haspopup="true" aria-expanded="false">
                     <i class="fa fa-globe bg-color-6" aria-hidden="true"></i> <span>Italiano</span>
                   </a>
                 {% endif %}
@@ -178,13 +201,15 @@
     <section class="pageTitleSection">
       <div class="container">
         <div class="pageTitleInfo">
-          <h2>{% t page.title %}</h2>
+          <h2>{% if page.collection == "posts" %}{% t page.group.title %}{% else %}{{ page_title }}{% endif %}</h2>
           <ol class="breadcrumb">
             <li><a href="/">Home</a></li>
-            {% if page.group %}
+            {% if page.group.namespace %}
+            <li><a href="{% tl page.group.namespace %}">{% t page.group.title %}</a></li>
+            {% elsif page.group %}
             <li>{% t page.group.title %}</li>
             {% endif %}
-            <li class="active">{% t page.title %}</li>
+            <li class="active">{{ page_title }}</li>
           </ol>
         </div>
       </div>
@@ -380,6 +405,45 @@
     {% endif %}
 
     {{content}}
+
+    {% assign blog_posts = site.posts | where: "listed", true %}
+    {% if page.features.blog and blog_posts.size > 0 %}
+    {% assign post = blog_posts.first %}
+    <!-- BLOG SECTION -->
+    <section class="whiteSection full-width clearfix homeBlog" id="blog">
+      <div class="container">
+        <div class="sectionTitle text-center">
+          <h2>
+            <span class="shape shape-left bg-color-3"></span>
+            <span>{% t blog.from_the_blog %}</span>
+            <span class="shape shape-right bg-color-3"></span>
+          </h2>
+        </div>
+
+        <div class="row homeBlogHighlight">
+          <div class="col-sm-6 col-xs-12">
+            <a href="{{ site.baseurl }}{{ post.url }}" class="blogCover">
+              <img src="{{ site.baseurl_root }}{{ post.image }}" alt="{{ post.image_alt | default: post.title | escape }}" class="img-rounded">
+            </a>
+          </div>
+          <div class="col-sm-6 col-xs-12">
+            <div class="schoolInfo">
+              <span class="homeBlogLabel bg-color-3">{% t blog.latest %}</span>
+              <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+              <p class="homeBlogMeta">
+                <i class="fa fa-calendar" aria-hidden="true"></i> {% include blog-date.html date=post.date %}
+                &nbsp;&middot;&nbsp;
+                {% include blog-author.html name=post.author %}
+              </p>
+              <p>{{ post.description }}</p>
+              <a href="{{ site.baseurl }}{{ post.url }}" class="btn btn-primary"><i class="fa fa-angle-double-right" aria-hidden="true"></i> {% t blog.read_more %}</a>
+              <a href="{% tl blog %}" class="btn btn-link homeBlogAll">{% t blog.all_posts %} <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    {% endif %}
 
     {% if page.features.strenghts %}
     <!-- FEATURE SECTION -->

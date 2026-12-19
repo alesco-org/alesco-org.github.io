@@ -1,0 +1,24 @@
+---
+layout: default
+title: titles.blog
+id: blog
+namespace: blog
+permalink: /blog/
+features:
+    breadcrumb: true
+    contacts: true
+---
+{% assign posts = site.posts | where: "listed", true %}
+<section class="mainContent full-width clearfix blogList">
+  <div class="container">
+    <p class="blogIntro text-center">{% t blog.intro %}</p>
+    {% if posts.size == 0 %}
+    <p class="text-center">{% t blog.empty %}</p>
+    {% endif %}
+    <div class="row blogGrid">
+      {% for post in posts %}
+        {% include blog-card.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

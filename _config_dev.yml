@@ -1,2 +1,3 @@
 baseurl: ""
 prod-mode: false
+blog_show_drafts: true

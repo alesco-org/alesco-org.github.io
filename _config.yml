@@ -19,7 +19,7 @@ contact:
 
 cookie-consent: false
 
-version: "11"
+version: "12"
 
 #url: http://brianmaierjr.github.com/long-haul
 baseurl: "https://ibambinidelcircomassimo.it"
@@ -41,6 +41,31 @@ gems:
 
 exclude:
  - examples
+ - AGENTS.md
+ - blog/AGENTS.md
+ - blog/tools
+
+# Blog images are served once, from the root site.
+exclude_from_localizations:
+ - blog/images
+
+timezone: Europe/Rome
+future: true
+
+defaults:
+  - scope:
+      path: "blog"
+      type: "posts"
+    values:
+      layout: post
+      permalink: /blog/:year/:month/:title/
+      group:
+        id: blog
+        title: titles.blog
+        namespace: blog
+      features:
+        breadcrumb: true
+        contacts: true
 
 languages: ["it", "en"]
 

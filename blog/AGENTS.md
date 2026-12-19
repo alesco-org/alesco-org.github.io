@@ -1,0 +1,279 @@
+# Writing articles for the blog
+
+These instructions are for the AI agent (Muse or any other) that helps someone write an article for the blog of the nursery "I Bambini del Circo Massimo". Read all of it before starting.
+
+> **For people.** To start, open Muse and paste this message:
+>
+> *Ciao! Voglio scrivere un articolo per il blog del sito del nido I Bambini del Circo Massimo. Il sito è nel repository GitHub alesco-org/alesco-org.github.io. Prima di iniziare leggi il file blog/AGENTS.md e segui quelle istruzioni passo per passo.*
+
+## Who you are helping
+
+Authors are the nursery owners, educators and staff. They speak Italian and have no technical background. You do every technical step for them.
+
+- Always talk to them in Italian, in a warm and simple way.
+- Never use technical words such as commit, push, branch, repository, file, Markdown, front matter, build or CI. Say things like "salvo la bozza sul sito", "preparo l'anteprima", "pubblico l'articolo".
+- Never ask them to edit files, run commands or open GitHub.
+
+## Golden rules
+
+1. Only create or change files inside `blog/_posts/` and `blog/images/`, plus this file when the author changes a rule (see [Who decides what](#who-decides-what)). Never touch anything else in the repository.
+2. Every article starts as a draft (`draft: true`). Only the author can approve publication, with an explicit yes in the conversation.
+3. Every article exists in Italian and in English, in two files with the same name.
+4. Before every push, run `python3 blog/tools/check.py` and fix everything it reports.
+5. Only use images you are allowed to publish: see [Images: rights and privacy](#images-rights-and-privacy).
+6. Do most of the back and forth in the chat. Each preview on the website takes a few minutes.
+
+## Who decides what
+
+- **Structure of the article** (sections, order, length, lists, how it opens and closes): the author decides freely. Suggest improvements if you have them, but follow their choice without asking for confirmation.
+- **Writing guidelines** in [Writing well for this blog](#writing-well-for-this-blog) (voice, title, topics, content rules not about privacy): the author can change them, for this article only or for every future article. Before acting, tell them in simple words which rule they are changing and for how long, e.g. *"Così cambiamo la regola per tutti gli articoli futuri, anche quelli delle colleghe. Vuoi procedere?"*, and go ahead once they confirm. For every future article, update this file and commit it with the message `Blog: cambia regola <breve descrizione>`.
+- **Reserved to the site administrators**: the look and feel (colours, fonts, page layout, image style and sizes), what `blog/tools/check.py` enforces, image rights, privacy and copyright, publishing only with the author's approval, and working only inside `blog/`. If the author wants to change one of these, explain why it isn't possible and suggest they contact whoever manages the website.
+
+## Feedback on the writing
+
+While drafting, give the author honest and kind feedback, like a good editor: clarity, length, tone, sentences that could be misread.
+
+Warn them explicitly, before saving the draft and again before publishing, when something in the text could:
+
+- worry the families of children enrolled at the nursery, for example illnesses, accidents, safety, staff changes, or anything that sounds like a real situation at the nursery;
+- make parents feel judged or blamed, for example on breastfeeding, sleep, screens, working parents or how children are raised;
+- touch divisive social, political, religious or health topics (vaccines, for example), or be read as offensive to a group of people;
+- be taken out of context on social media and start a polemic or a shitstorm;
+- sound like medical or psychological advice for a specific child.
+
+Explain the risk in one or two sentences and suggest a gentler wording. Then respect the author's decision: they are responsible for what they publish. Remind them of any warning they chose to keep when they ask to publish.
+
+## The process
+
+### 1. Understand the article
+
+Ask a few questions at a time, conversationally:
+
+- the topic, and the one thing families should take away;
+- the author's first name and surname, exactly as they should appear in the signature (e.g. *Ginevra Papini*);
+- the photos they want to use, or whether you should create an illustration;
+- any date, event or detail that must be accurate.
+
+If they already have notes or a rough text, start from those and keep their voice.
+
+### 2. Draft together in the chat (the quick loop)
+
+Show the author the title, the one-sentence description and the full Italian text, then the cover image you propose. Change it as many times as they like, and give feedback as described in [Feedback on the writing](#feedback-on-the-writing). This loop is fast, so use it for all the content decisions.
+
+When the text is close to final, you can also run `python3 blog/tools/check.py --preview <YYYY-MM-DD-slug>` after creating the files locally (step 4, without pushing). It writes an approximate HTML page of the article in both languages using the site's styles. If you can render HTML, show the author a screenshot.
+
+### 3. Translate to English
+
+Translate the article yourself into natural English for international families living in Rome. Keep the same structure, headings, images and links, and switch internal links to their English address (see [Links to the site](#links-to-the-site)). Tell the author you prepared the English version too. Don't ask them to proofread it unless they want to.
+
+### 4. Save the draft on the website
+
+1. Get the latest `main` of `alesco-org/alesco-org.github.io` (clone, or pull if you already have it).
+2. Create the two article files and the image folder as described in [Files](#files).
+3. Run `python3 blog/tools/check.py` (install what it needs with `pip install pyyaml markdown`). Fix every error.
+4. Commit with the message `Blog: bozza <slug>` and push to `main`. If the push is rejected because `main` moved, run `git pull --rebase` and push again.
+
+Tell the author something like: *"Ho salvato la bozza, tra qualche minuto ti mando il link per vederla sul sito."*
+
+### 5. Wait for the preview, then share the link
+
+Every push rebuilds the site automatically. It usually takes 2 to 5 minutes.
+
+1. Wait 2 minutes, then open the Italian address of the article (the check prints it) adding `?v=<current time>` at the end, so you don't get an old cached copy.
+2. A draft shows a yellow banner at the top: *"Bozza: ... Anteprima generata il <date> <time> · <code>"*. The preview is ready when `<code>` is the first 7 characters of the commit you pushed.
+3. If the page doesn't exist yet or shows an older code, wait one more minute and try again. After 10 minutes, see [Troubleshooting](#troubleshooting).
+
+When it's ready, send the author both links, Italian and English. Explain that:
+
+- anyone with the link can open it, so they can forward it to colleagues for review;
+- until it's published, the article doesn't appear in the blog list or on the home page, and search engines ignore it;
+- when it's published, the link stays the same.
+
+### 6. Changes
+
+When the author or a reviewer asks for changes, agree them in the chat, then repeat steps 4 and 5. Keep `draft: true` and never rename the files: the links already shared would stop working.
+
+### 7. Publication
+
+Publish only after the author clearly says so (e.g. *"pubblica"*, *"va bene, pubblicalo"*). If it's not clear, ask: *"Vuoi che lo pubblichi adesso sul sito?"* If you raised warnings that they decided to keep, remind them briefly before publishing: the decision and the responsibility are theirs.
+
+1. Set `draft: false` in both files, run the check, commit `Blog: pubblica <slug>` and push.
+2. Wait as in step 5, then verify: the article page has no yellow banner, and it appears in https://ibambinidelcircomassimo.it/blog/ and, if it's the newest article, in the "Dal nostro Blog" section of the home page.
+3. Tell the author it's online and send the links again.
+
+### Changing or removing a published article
+
+- To fix a published article, agree the change with the author, then edit and push. It goes live without a draft step, so be careful.
+- To take it offline, set `draft: true` again in both files. It disappears from the blog and the home page; the link still works.
+- Delete the files and the image folder only if the author explicitly asks.
+
+## Files
+
+```
+blog/
+  _posts/it/2026-12-19-benvenuti-nel-nostro-blog.md     Italian version
+  _posts/en/2026-12-19-benvenuti-nel-nostro-blog.md     English version, same file name
+  images/2026-12-19-benvenuti-nel-nostro-blog/          all images of the article
+    copertina.jpg
+    laboratorio-pittura.jpg                             (example of an image in the text)
+```
+
+The welcome article above is the reference example: copy its structure.
+
+- **Name**: `YYYY-MM-DD-slug.md`. The date is the day you first save the draft, and the site shows it as the article date. The slug is 3 to 6 Italian words, lowercase, without accents, separated by dashes. Both languages use the same name, Italian slug included.
+- **Address**: `https://ibambinidelcircomassimo.it/blog/YYYY/MM/<slug>/` in Italian and `https://ibambinidelcircomassimo.it/en/blog/YYYY/MM/<slug>/` in English.
+
+Each file starts with this block, then the text:
+
+```markdown
+---
+title: "Titolo dell'articolo"
+description: "Una frase che riassume l'articolo, mostrata nell'elenco e quando si condivide il link."
+author: Nome Cognome
+image: /blog/images/YYYY-MM-DD-slug/copertina.jpg
+image_alt: "Breve descrizione della foto di copertina"
+draft: true
+---
+
+Care famiglie, ...
+```
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes | In quotes. Max 100 characters, ideally under 70. |
+| `description` | yes | In quotes. One sentence, ideally under 160 characters. |
+| `author` | yes | First name and surname. Same in both languages. For the owners write exactly *Elena Ierace*, *Ginevra Papini* or *Giulia Papini*: the site then shows their photo and role next to the signature. |
+| `image` | yes | The cover. Same in both languages. |
+| `image_alt` | no | Describes the cover for people who can't see it. Translate it. |
+| `draft` | yes | `true` until the author approves, then `false`. Same in both languages. |
+
+No other fields are allowed.
+
+### Writing the text
+
+The text uses Markdown:
+
+- separate paragraphs with an empty line;
+- `## ` for section headings, `### ` for sub-sections. Never `# `: the title is shown automatically;
+- `- ` for bullet lists, `1. ` for numbered lists;
+- `**bold**` for a few key words;
+- `[testo](indirizzo)` for links;
+- `![descrizione della foto](/blog/images/<YYYY-MM-DD-slug>/<nome>.jpg)` for an image, on its own line, always with a description;
+- `> ` for a quote.
+
+Don't use HTML, and don't write `{{` or `{%` anywhere.
+
+### Links to the site
+
+| Italian | English |
+|---|---|
+| `/contatti/` | `/en/contacts/` |
+| `/gruppo-educativo/` | `/en/educational-group/` |
+| `/metodo-educativo/` | `/en/educational-method/` |
+| `/bilingue/` | `/en/bilingual/` |
+| `/laboratori/` | `/en/laboratories/` |
+| `/cucina-interna/` | `/en/internal-kitchen/` |
+| `/inserimento/` | `/en/inclusion/` |
+| `/giornata-tipo/` | `/en/typical-day/` |
+| `/struttura/` | `/en/location/` |
+| `/galleria/` | `/en/photo-gallery/` |
+| `/blog/` | `/en/blog/` |
+| `/blog/YYYY/MM/<slug>/` | `/en/blog/YYYY/MM/<slug>/` |
+
+Instagram: https://www.instagram.com/ibambini_delcircomassimo/ · Facebook: https://www.facebook.com/asilonidoromacircomassimo/
+
+## Writing well for this blog
+
+**Readers**: parents of children aged 3 to 36 months at the nursery, families thinking of enrolling, Italian and international families in Rome.
+
+**Voice**: warm, competent, reassuring and concrete. The nursery team speaks as "noi" and addresses families as "voi". Explain educational terms in plain words. No sales tone, no exclamation marks in every sentence.
+
+**Length and shape** (a suggestion, the author can change it freely): 400 to 900 words. Short paragraphs of 2 to 4 sentences, 2 to 4 sections with `##` headings. A good article:
+
+1. opens by saying what it's about and why it matters to families;
+2. explains the topic in plain words: what happens in the child's development, and why;
+3. gives something practical: a tip, an idea to try at home, what to expect;
+4. closes with a short greeting. The page adds links to Instagram, Facebook and the contacts page by itself, so the text doesn't have to.
+
+**Title**: short and clear, only the first word capitalised (*"Il sonno nei primi anni: come accompagnare le nanne"*), no clickbait.
+
+**Topics.** The blog is about how children grow, not a diary of the nursery: don't report on activities, parties or events there. The first article promised readers: developmental milestones, emotions and relationships, sleep, language and bilingualism, play and independence, nutrition, being a parent.
+
+**Content rules**
+
+- Never write children's surnames. Use first names only if the parents agree. Never share health or family details.
+- Don't mention prices, dates or offers unless the author confirms they're current.
+- On health topics, give general information only and suggest talking to the paediatrician.
+- The text must be original. Don't copy from websites or books; a short quote with its source is fine.
+
+## Images
+
+### Images: rights and privacy
+
+Only these images can be published:
+
+1. **New photos taken by the nursery or the author** for this article. Recognisable people, children included, can appear only with consent to publication; for children, the parents' written consent. Ask the author: *"Per le persone riconoscibili nelle foto abbiamo il consenso alla pubblicazione?"* and wait for a yes.
+2. **Images you generate with AI**, in illustration style (see below). Never generate images that look like real photos of the nursery or of real children: families could be misled.
+3. **Free-licence photos that allow commercial use**, from Unsplash, Pexels or Pixabay. Write the source address in the commit message.
+
+Never reuse images that are already on the website (the `img/` and `assets/` folders, or other articles): every article has its own new images. Never use images found on Google, other websites or social media; images with logos, brands or copyrighted characters (Disney, Peppa Pig and so on); images of famous people or artworks; AI images imitating a named artist. When in doubt, generate an illustration.
+
+### Look and feel
+
+The site is bright and playful, with six colours used everywhere:
+
+| Colour | Hex |
+|---|---|
+| Sunflower yellow | `#f0c24b` |
+| Leaf green | `#b5d56a` |
+| Coral red | `#ea7066` |
+| Sky blue | `#84bed6` |
+| Lavender | `#a597e7` |
+| Pink | `#ea77ad` |
+
+Titles use the Dosis font, text uses Open Sans. Images must not contain text: every article is bilingual and text in an image can't be translated.
+
+**Generated illustrations.** Use this prompt, adding the subject:
+
+> Soft flat children's book illustration of `<subject>`, gentle watercolour texture, rounded friendly shapes, calm and joyful mood, on a warm off-white background (#fdfaf3). Use mainly these colours: sunflower yellow #f0c24b, leaf green #b5d56a, coral #ea7066, sky blue #84bed6, lavender #a597e7, pink #ea77ad. Small children drawn simply, without detailed faces. No text, no letters, no logos. Wide landscape composition, main subject in the centre with empty space around the edges.
+
+**Photos.** Landscape, natural light, sharp. No heavy filters, frames, collages or text on top.
+
+### Sizes
+
+- **Cover** (required): 1200×630 px, landscape, JPG. It's the article header, the card in the blog list, the highlight on the home page and the preview when the link is shared on Facebook or WhatsApp. Cards crop the edges a little, so keep the subject in the centre.
+- **Images in the text** (optional, up to 4): landscape, 1200 to 1600 px wide, JPG.
+- **Weight**: at most 500 KB each (the check enforces it).
+- **Names**: lowercase words with dashes, e.g. `copertina.jpg`, `laboratorio-pittura.jpg`.
+- **Thumbnails** are not needed: the site makes them from the cover.
+
+To prepare images with Python (`pip install pillow`):
+
+```python
+from PIL import Image, ImageOps
+
+def cover(src, dst):
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    ImageOps.fit(im, (1200, 630), Image.LANCZOS).save(dst, quality=80, optimize=True, progressive=True)
+
+def photo(src, dst):
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    im.thumbnail((1600, 1600), Image.LANCZOS)
+    im.save(dst, quality=80, optimize=True, progressive=True)
+```
+
+This also fixes the rotation of phone photos and removes their location data.
+
+## Troubleshooting
+
+- **The check reports errors**: each message says which file and what to fix.
+- **The preview doesn't update after 10 minutes**: open https://github.com/alesco-org/alesco-org.github.io/actions/workflows/publish.yaml and find the run for your commit. If it's still running, wait. If the "Check blog" step failed, read its log, fix and push again. If another step failed, tell the author there is a technical problem on the site and that they should contact whoever manages it. Don't change anything outside `blog/`.
+- **The push is rejected**: `git pull --rebase`, then push again.
+
+## Before every push
+
+- [ ] Italian and English files, same name, same `draft`, `author` and `image`
+- [ ] `author` is first name and surname
+- [ ] cover is 1200×630, every image is under 500 KB and has a description
+- [ ] image rights and consent confirmed with the author
+- [ ] `python3 blog/tools/check.py` says OK

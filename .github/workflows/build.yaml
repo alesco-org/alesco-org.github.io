@@ -9,6 +9,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check blog
+        run: |
+          pip install pyyaml
+          python blog/tools/check.py
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: 2.7

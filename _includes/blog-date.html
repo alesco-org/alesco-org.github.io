@@ -1,0 +1,10 @@
+{%- assign blog_day = include.date | date: "%-d" -%}
+{%- assign blog_month_key = include.date | date: "%-m" | prepend: "blog.months.m" -%}
+{%- capture blog_month %}{% t blog_month_key %}{% endcapture -%}
+{%- if include.sticker -%}
+{{ blog_day }}<br>{{ blog_month | slice: 0, 3 }}
+{%- elsif site.lang == "it" -%}
+{{ blog_day }} {{ blog_month }} {{ include.date | date: "%Y" }}
+{%- else -%}
+{{ blog_month }} {{ blog_day }}, {{ include.date | date: "%Y" }}
+{%- endif -%}

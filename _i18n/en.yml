@@ -10,6 +10,7 @@ cookie:
 
 
 titles:
+  blog: Blog
   gruppo-educativo: Educational Group
   chi-siamo: Who We Are
   struttura: The Location
@@ -34,6 +35,7 @@ titles:
   promotion-2019: Promotion 2019
 
 global:
+  blog: Blog
   info: Info
   contact_us: Contact Us
   contact_us_long: Contact us to have more information. We can schedule a meeting so you can see the location and get to know our educational project.
@@ -77,6 +79,34 @@ global:
   medium: Room of medium children
   big: Room of big children
   sleeping: Sleeping room
+
+blog:
+  intro: "A space about how children grow from 0 to 3: development, emotions, sleep, language and practical advice for families, from our psychologists and educators."
+  empty: "The first articles are coming soon!"
+  from_the_blog: From our Blog
+  latest: Latest article
+  read: Read
+  read_more: Read the article
+  all_posts: All articles
+  other_posts: More articles
+  written_by: Written by
+  follow: "Follow us or write to us:"
+  draft_title: "Draft:"
+  draft_banner: "this is a preview, the article is not published yet and does not appear in the blog or on the home page."
+  draft_built_at: "Preview built on"
+  months:
+    m1: January
+    m2: February
+    m3: March
+    m4: April
+    m5: May
+    m6: June
+    m7: July
+    m8: August
+    m9: September
+    m10: October
+    m11: November
+    m12: December
 
 slide:
   s1:

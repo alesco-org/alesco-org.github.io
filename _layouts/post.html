@@ -1,0 +1,64 @@
+---
+layout: default
+---
+{%- assign color = page.date | date: "%-j" | modulo: 6 | plus: 1 -%}
+{% if page.draft %}
+<div class="blogDraftBanner">
+  <div class="container">
+    <strong><i class="fa fa-eye" aria-hidden="true"></i> {% t blog.draft_title %}</strong> {% t blog.draft_banner %}
+    <span class="blogDraftBuild">{% t blog.draft_built_at %} {{ site.time | date: "%d/%m/%Y %H:%M" }}{% if site.build_sha %} · {{ site.build_sha }}{% endif %}</span>
+  </div>
+</div>
+{% endif %}
+
+<section class="mainContent full-width clearfix blogPost">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 col-xs-12 block">
+        <div class="thumbnail thumbnailContent">
+          <img src="{{ site.baseurl_root }}{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}" class="img-responsive">
+          <div class="sticker-round bg-color-{{ color }}">{% include blog-date.html date=page.date sticker=true %}</div>
+          <div class="caption border-color-{{ color }} singleBlog">
+            <h1 class="color-{{ color }}">{{ page.title }}</h1>
+            <ul class="list-inline blogInfo">
+              <li>{% include blog-author.html name=page.author %}</li>
+              <li><i class="fa fa-calendar" aria-hidden="true"></i> {% include blog-date.html date=page.date %}</li>
+            </ul>
+            <div class="blogContent">
+              {{ content }}
+            </div>
+            {% include blog-author.html name=page.author box=true color=color %}
+            <div class="blogFollow">
+              <span>{% t blog.follow %}</span>
+              <ul class="list-inline socailLink">
+                <li><a href="{{ site.social.instagram }}" target="_blank" rel="noopener" class="bg-color-6" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a href="{{ site.social.facebook }}" target="_blank" rel="noopener" class="bg-color-4" title="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                <li><a href="{% tl contatti %}" class="bg-color-2" title="{% t global.contacts %}"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% assign other_posts = site.posts | where: "listed", true | where_exp: "p", "p.url != page.url" %}
+    {% if other_posts.size > 0 %}
+    <div class="sectionTitle text-center blogOthersTitle">
+      <h2>
+        <span class="shape shape-left bg-color-{{ color }}"></span>
+        <span>{% t blog.other_posts %}</span>
+        <span class="shape shape-right bg-color-{{ color }}"></span>
+      </h2>
+    </div>
+    <div class="row blogGrid">
+      {% for post in other_posts limit: 3 %}
+        {% include blog-card.html post=post %}
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="btnArea">
+      <a href="{% tl blog %}" class="btn btn-primary"><i class="fa fa-pencil" aria-hidden="true"></i> {% t blog.all_posts %}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,22 @@
+{%- assign blog_author_picture = nil -%}
+{%- assign blog_author_role = nil -%}
+{%- for owner in site.translations[site.lang].home.teachers -%}
+  {%- if owner[1].name == include.name -%}
+    {%- assign blog_author_picture = owner[1].picture -%}
+    {%- assign blog_author_role = owner[1].description -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if include.box -%}
+<div class="blogAuthor">
+  {% if blog_author_picture %}<img src="{{ site.baseurl_root }}/{{ blog_author_picture }}" alt="{{ include.name | escape }}" class="img-circle blogAuthorPhoto border-color-{{ include.color }}">{% endif %}
+  <div>
+    <span class="blogAuthorLabel">{% t blog.written_by %}</span>
+    <strong class="color-{{ include.color }}">{{ include.name }}</strong>
+    {% if blog_author_role %}<span class="blogAuthorRole">{{ blog_author_role }}</span>{% endif %}
+  </div>
+</div>
+{%- elsif blog_author_picture -%}
+<img src="{{ site.baseurl_root }}/{{ blog_author_picture }}" alt="" class="img-circle blogAuthorAvatar">{{ include.name }}
+{%- else -%}
+<i class="fa fa-user" aria-hidden="true"></i> {{ include.name }}
+{%- endif -%}

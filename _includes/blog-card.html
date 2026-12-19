@@ -1,0 +1,20 @@
+{%- assign post = include.post -%}
+{%- assign color = post.date | date: "%-j" | modulo: 6 | plus: 1 -%}
+{%- assign btn_colors = "yellow,green,red,sky,purple,pink" | split: "," -%}
+{%- assign btn_index = color | minus: 1 -%}
+<div class="col-sm-4 col-xs-12 block blogCard">
+  <div class="thumbnail thumbnailContent">
+    <a href="{{ site.baseurl }}{{ post.url }}" class="blogCover"><img src="{{ site.baseurl_root }}{{ post.image }}" alt="{{ post.image_alt | default: post.title | escape }}"></a>
+    <div class="sticker-round bg-color-{{ color }}">{% include blog-date.html date=post.date sticker=true %}</div>
+    <div class="caption border-color-{{ color }}">
+      <h3><a href="{{ site.baseurl }}{{ post.url }}" class="color-{{ color }}">{{ post.title }}</a></h3>
+      <ul class="list-inline">
+        <li>{% include blog-author.html name=post.author %}</li>
+      </ul>
+      <p>{{ post.description }}</p>
+      <ul class="list-inline btn-{{ btn_colors[btn_index] }}">
+        <li><a href="{{ site.baseurl }}{{ post.url }}" class="btn btn-link"><i class="fa fa-angle-double-right" aria-hidden="true"></i> {% t blog.read %}</a></li>
+      </ul>
+    </div>
+  </div>
+</div>

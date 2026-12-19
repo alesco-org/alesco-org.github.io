@@ -9,6 +9,7 @@ cookie:
   deny: Continua senza accettare
 
 titles:
+  blog: Blog
   gruppo-educativo: Gruppo Educativo
   chi-siamo: Chi Siamo
   struttura: La Struttura
@@ -34,6 +35,7 @@ titles:
 
 
 global:
+  blog: Blog
   info: Informazioni
   contact_us: Contattaci
   contact_us_long: Contattaci per avere maggiori informazioni. Potrai prendere un appuntamento per vedere la struttura e conoscere il nostro progetto educativo.
@@ -77,6 +79,34 @@ global:
   medium: Stanza dei Medi
   big: Stanza dei Grandi
   sleeping: Stanza delle Ninne
+
+blog:
+  intro: "Uno spazio dedicato alla crescita dei bambini da 0 a 3 anni: sviluppo, emozioni, sonno, linguaggio e consigli pratici per le famiglie, a cura delle nostre psicologhe ed educatrici."
+  empty: "Presto i primi articoli!"
+  from_the_blog: Dal nostro Blog
+  latest: Ultimo articolo
+  read: Leggi
+  read_more: Leggi l'articolo
+  all_posts: Tutti gli articoli
+  other_posts: Altri articoli
+  written_by: Scritto da
+  follow: "Seguiteci o scriveteci:"
+  draft_title: "Bozza:"
+  draft_banner: "questa è un'anteprima, l'articolo non è ancora pubblicato e non compare nel blog né nella home page."
+  draft_built_at: "Anteprima generata il"
+  months:
+    m1: gennaio
+    m2: febbraio
+    m3: marzo
+    m4: aprile
+    m5: maggio
+    m6: giugno
+    m7: luglio
+    m8: agosto
+    m9: settembre
+    m10: ottobre
+    m11: novembre
+    m12: dicembre
 
 slide:
   s1:
