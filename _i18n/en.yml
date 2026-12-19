@@ -1,44 +1,44 @@
-title: I Bambini Del Circo Massimo
+title: I Bambini del Circo Massimo
 
 info:
   opening_hours: "Mon-Fri 7:30 AM - 6:30 PM"
 
 cookie:
-  desc: We and third parties use cookies for technical reasons and, with your consent, also for other statistical and profiling goals described in the Cookie Policy. You are free to allow your consent clicking on the \"Accept\" button. By clicking on the \"Refuse\" button you only allow using technical cookies instead.
+  desc: We and selected third parties use cookies for technical purposes and, with your consent, for the statistical and profiling purposes described in the Cookie Policy. You can give your consent by clicking the "Accept" button. By clicking "Refuse", you only allow technical cookies.
   allow: Accept
   deny: Refuse
 
 
 titles:
   blog: Blog
-  gruppo-educativo: Educational Group
+  gruppo-educativo: Educational Team
   chi-siamo: Who We Are
   struttura: The Location
-  metodo-educativo: Educational Method
+  metodo-educativo: Educational Approach
   lavora-con-noi: Work with Us
-  laboratori: Laboratories
+  laboratori: Workshops
   pediatra: Pediatrician
-  bilingue: Daycare School
-  cucina-interna: Internal Kitchen
+  bilingue: Daycare
+  cucina-interna: In-House Kitchen
   servizi: Services
   open-day-2017: Open Day 2017
   open-day-2018: Open Day 2018
   open-day-2019: Open Day 2019
   privacy: Privacy Policy
-  al-nido: Daycare
-  inserimento: Adaptation
-  giornata-tipo: Typical Day
+  al-nido: At the Daycare
+  inserimento: Settling In
+  giornata-tipo: A Typical Day
   galleria: Photo Gallery
   contatti: Contacts
   conferma: Message Sent!
-  affitto-sale: Rent Halls and Garden
+  affitto-sale: Rooms and Garden for Rent
   promotion-2019: Promotion 2019
 
 global:
   blog: Blog
   info: Info
   contact_us: Contact Us
-  contact_us_long: Contact us to have more information. We can schedule a meeting so you can see the location and get to know our educational project.
+  contact_us_long: Contact us for more information. We can arrange a visit so you can see the location and get to know our educational project.
   contacts: Contacts
   gallery: Photo Gallery
   rooms: Rooms
@@ -46,8 +46,8 @@ global:
   activities: Activities
   full_gallery: Full Photo Gallery
   owners: The Directors
-  laboratories: Laboratories
-  group: Educational Group
+  laboratories: Workshops
+  group: Educational Team
   where: Where We Are
   warning: Notice
   address: Address
@@ -59,26 +59,26 @@ global:
   instagram_profile: Instagram Profile
   read_post: Read the post
   send_us_a_message: Send us a message
-  write_us: Write us
+  write_us: Write to us
   location: The Location
-  method: Educational Method
+  method: Educational Approach
   work_with_us: Work with Us
   doctor: Pediatrician
-  bilingual: Daycare School
-  kitchen: Internal Kitchen
-  reservations: Rent Location
-  nursery: Daycare
-  inclusion: Adaptation
-  day: Typical Day
+  bilingual: Daycare
+  kitchen: In-House Kitchen
+  reservations: Venue Rental
+  nursery: At the Daycare
+  inclusion: Settling In
+  day: A Typical Day
   photo: Photos
   services: Services
   who: Who We Are
   home: Home
   language: Language
-  infants: Room of little children
-  medium: Room of medium children
-  big: Room of big children
-  sleeping: Sleeping room
+  infants: Infants' Room
+  medium: Toddlers' Room
+  big: Big Kids' Room
+  sleeping: Nap Room
 
 blog:
   intro: "A space about how children grow from 0 to 3: development, emotions, sleep, language and practical advice for families, from our psychologists and educators."
@@ -92,7 +92,7 @@ blog:
   written_by: Written by
   follow: "Follow us or write to us:"
   draft_title: "Draft:"
-  draft_banner: "this is a preview, the article is not published yet and does not appear in the blog or on the home page."
+  draft_banner: "this is a preview. The article is not published yet and doesn't appear in the blog or on the home page."
   draft_built_at: "Preview built on"
   months:
     m1: January
@@ -111,23 +111,23 @@ blog:
 slide:
   s1:
     title: "I Bambini del Circo Massimo"
-    description: "The adventure of growing together..."
+    description: "The adventure of growing up together..."
     align: "left"
     img: "img/header/header-1-cropped.jpg"
   s2:
     title: "I Bambini del Circo Massimo"
-    description: "As if they were in your arms..."
+    description: "Welcomed as if they were in your arms..."
     align: "right"
     img: "img/header/header-2-cropped.jpg"
   s3:
     title: "I Bambini del Circo Massimo"
-    description: "The Joy of learning..."
+    description: "The joy of learning..."
     align: "right"
     img: "img/header/header-3-cropped.jpg"
 
 alert:
   #message: "Hot Deal: enroll before July 23rd to get 50% off on both subscription and 1st month fees!"
-  message: "Enrollment now open: few spots available."
+  message: "Enrollment is open: only a few places left."
 
 section:
   s1:
@@ -150,53 +150,52 @@ section:
 home:
   title: The daycare
   p1: |-
-    The daycare "I Bambini del Circo Massimo" is an infant and toddler daycare, located in the heart of Rome, for children from 3 months to 3 years old
-    coming from all over the world. Among the multiple educational activities that it offers, children of all ages also benefit from the presence of 
-    specialized educators who teach the English language every day.
+    "I Bambini del Circo Massimo" is an infant and toddler daycare in the heart of Rome's historic center, for children from 3 months to 3 years old
+    from all over the world. Alongside its many educational activities, specialized educators teach English every day to children of all ages.
   p2: |-
-    The school is located on a single floor of 220 squared meters indoor plus a garden of 150 squared meters.
-    The common area at the entrance contains the lobby and a multipurpose hall dedicated to meals and some daily activities. 
-    The hall dedicated to infants is divided into a game area and a sleeping section.
-    There are three large multipurpose rooms for expressive activities, symbolic games and psychomotricity.
+    The daycare is on a single floor, with about 220 square meters indoors and a 150 square meter garden.
+    The entrance area includes the welcome area and a multipurpose hall used for meals and daily activities.
+    The infants' area is divided into a play area and a sleeping area.
+    There are three large multipurpose rooms for expressive activities, symbolic play and psychomotor activities.
   p3: |-
-    The structure of the daycare allows to divide childrens into different age ranges. In every room there's a place for changing children.
-    Every environment is designed to promote social activities and autonomy of every child. Each class is children-friendly and well suited for their respective age.
+    The layout of the daycare allows us to divide children by age group, and every room has its own changing area.
+    Every space is designed to encourage socialization and independence, and each room is child-sized and suited to the children's age.
   p4: |-
-    The daycare contains an external garden equipped with several outdoor games and an internal kitchen where we prepare fresh meals every day.
-  why: Why choosing us?
+    The daycare has an outdoor garden equipped with several play structures, and an in-house kitchen where fresh meals are prepared every day.
+  why: Why choose us?
   services:
     s1:
-      title: School
-      description: Let's become citizens of the world! Learning English as a second language enriches and stimulates curiosity in children.
+      title: English Workshops
+      description: Let's become citizens of the world! Learning English as a second language enriches and stimulates children's natural curiosity.
       icon: "fa-globe"
     s2:
       title: Qualified Staff
-      description: The daycare is managed by psychologists and professional educators.
+      description: The daycare is run by psychologists and professional educators.
       icon: "fa-graduation-cap"
     s3:
-      title: Flexible hours
-      description: We provide several options for exit hours to help families.
+      title: Flexible Hours
+      description: We offer several pick-up times to meet families' needs.
       icon: "fa-clock-o"
     s4:
-      title: Continuous Training
-      description: The staff continuously follows courses for first aid, PBLS, HACCP and security.
+      title: Ongoing Training
+      description: Our staff regularly attends refresher courses in pediatric first aid and choking response, HACCP and safety.
       icon: "fa-pencil"
     s5:
       title: Healthy Food
-      description: Our meals are prepared every day by our chef ad developed by a nutritionist.
+      description: Our meals are cooked every day by our cook, following menus designed by a nutritionist.
       icon: "fa-cutlery"
     s6:
-      title: Music Laboratory
-      description: Children follow a music laboratory with Gordon's method, given by professional teachers.
+      title: Music Workshop
+      description: Children attend music classes based on the Gordon method, led by an experienced teacher.
       icon: "fa-music"
-    
-    
-  know: Do you want to know more?
-  contact_desc: Contact us for scheduling a visit. We'll show you the location and our educational project.
+
+
+  know: Would you like to get to know us better?
+  contact_desc: Contact us to book a visit. We'll show you the location and our educational project.
   teachers:
     elena:
       name: Elena Ierace
-      description: "Psychologist and Family Psychoterapist"
+      description: "Psychologist and Family Psychotherapist"
       picture: "assets/titolari/elena.jpg"
     ginevra:
       name: Ginevra Papini
@@ -204,37 +203,37 @@ home:
       picture: "assets/titolari/ginevra.jpg"
     giulia:
       name: Giulia Papini
-      description: "Psychologist and Family Psychoterapist"
+      description: "Psychologist and Family Psychotherapist"
       picture: "assets/titolari/giulia.jpg"
 
 
 contacts:
   send_message: Send us a message!
   desc: |-
-    If you're looking for a daycare for your child and want to have more information, send us a message using the form below.
-    We'll contact you back as soon as possible.
-  disclaimer: This form <strong>is reserved to parents</strong> who want more information on the daycare school. For job offerings, please visit the page
-  disclaimer-page: "\"Work with us\""
+    If you're looking for a daycare for your child and would like more information, send us a message using the form below.
+    We'll get back to you as soon as possible.
+  disclaimer: This form <strong>is reserved for parents</strong> who would like information about the daycare. For job applications, please visit the
+  disclaimer-page: "\"Work with Us\" page"
   placeholders:
-    name: Name and Surname (eg. John Doe) *
-    email: Email Address (eg. johndoe@gmail.com) *
-    phone: Phone Number (eg. +33 333444555)
+    name: First and last name (e.g. John Doe) *
+    email: Email address (e.g. johndoe@gmail.com) *
+    phone: Phone number (e.g. +39 333444555)
     message: Write your message here *
   reason:
     select: "- select a reason -"
-    info: Information about enrollment in the daycare
-    work: I want to work with you
-    reserve: I want to reserve some halls or the garden
+    info: Information about enrollment
+    work: I'd like to work with you
+    reserve: I'd like to rent the rooms or the garden
     other: Other information
-  disclaimer2: To send work proposals, please follow instructions in the page
-  disclaimer2-page: "\"Work with us\""
+  disclaimer2: To apply for a job, please follow the instructions on the
+  disclaimer2-page: "\"Work with Us\" page"
   send: Send
   reaching: How to get here
   location:
-    p1: The daycare is located in <strong>via del Circo Massimo 9</strong>, where via del Circo Massimo crosses viale Aventino (in front of the FAO building), and it's located nearby the metro B station "Circo Massimo".
-    p2: The daycare is easily reachable in few minutes using public transportation from
-    metro: <strong>Metro B:</strong> few minutes from metro stations of <strong>Marconi, Basilica S. Paolo, Garbatella, Piramide, (Circo Massimo), Colosseo, Cavour, Termini, Castro Pretorio and Policlinico.</strong>
-    tram: <strong>Tram nr. 3:</strong> few stops from <strong>San Giovanni, Manzoni, via Labicana, via Merulana, (Circo Massimo), viale Aventino, via Marmorata, Porta Portese and Trastevere.</strong>
+    p1: The daycare is at <strong>via del Circo Massimo 9</strong>, at the corner of via del Circo Massimo and viale Aventino (opposite the FAO building), a short walk from the "Circo Massimo" station on metro line B.
+    p2: "The daycare is easy to reach by public transport:"
+    metro: <strong>Metro B:</strong> a few minutes from the stations of <strong>Marconi, Basilica S. Paolo, Garbatella, Piramide, (Circo Massimo), Colosseo, Cavour, Termini, Castro Pretorio and Policlinico.</strong>
+    tram: <strong>Tram no. 3:</strong> a few stops from <strong>San Giovanni, Manzoni, via Labicana, via Merulana, (Circo Massimo), viale Aventino, via Marmorata, Porta Portese and Trastevere.</strong>
 
 
 sentence:
@@ -243,108 +242,108 @@ sentence:
   author: "Maria Montessori"
 
 group:
-  title: Educational Group
-  p1: The daycare school "I Bambini del Circo Massimo" is an educational service directed by three people.
-  p2: <strong>Giulia Papini</strong>, owner and coordinator, <mark>Master's Degree in Psychology of Childhood and Family and specialized in Familiy Psychoteraphy</mark>. She cares about coordinating daily activities, laboratories and defining the pedagogical project.
-  p3: <strong>Elena Ierace</strong>, owner and educator, <mark>Master's Degree in Psychology of Childhood and Family and specialized in Familiy Psychoteraphy</mark>. She cares about daily work organization and works in the various classes divided by child age.
-  p4: <strong>Ginevra Papini</strong>, owner and educator, graduated as Social Services Technician and <mark>specialized as Professional Educator and Sleep Consultant</mark>. She cares about organizing the daily activities, taking care of the children and supporting families as sleep consultant.
-  p5: All other educators who follow daily activities own all requirements and degrees required by laws, and also a lot of experience in working with children.
+  title: Educational Team
+  p1: The daycare "I Bambini del Circo Massimo" is an educational service run by three owners, all qualified in the field.
+  p2: <strong>Giulia Papini</strong>, owner and coordinator, <mark>holds a Master's degree in Child and Family Psychology and is specialized in Family Psychotherapy</mark>. She coordinates daily activities and external workshops, and defines the educational project.
+  p3: <strong>Elena Ierace</strong>, owner and educator, <mark>holds a Master's degree in Child and Family Psychology and is specialized in Family Psychotherapy</mark>. She manages the daily running of the classes, which are organized by age group.
+  p4: <strong>Ginevra Papini</strong>, owner and educator, holds a diploma as a Social Services Technician and <mark>is specialized as a Professional Educator and Sleep Consultant</mark>. She organizes the activities, looks after the children and supports families as a sleep consultant.
+  p5: All the educators who run the daily activities hold the qualifications required by law and have extensive experience with children.
 
 location:
   see-all: Full Photo Gallery
   p1: |-
-    The daycare "I Bambini del Circo Massimo" is an infant and toddler care school for children from 3 months to 3 years old. It's
-    located on a single floor of 220 squared meters indoor plus a garden of 150 squared meters.
-    The common area at the entrance contains the lobby and a multipurpose hall dedicated to meals and some daily activities.
+    "I Bambini del Circo Massimo" is an infant and toddler daycare for children from 3 months to 3 years old. It is
+    on a single floor, with about 220 square meters indoors and a 150 square meter garden.
+    The entrance area includes the welcome area and a multipurpose hall used for meals and daily activities.
   p2: |-
-    The hall dedicated to infants is divided into a game area and a sleeping section.
-    There are three big multipurpose rooms for expressive activities, symbolic games and psychomotricity.
+    The infants' area is divided into a play area and a sleeping area.
+    There are three large multipurpose rooms for expressive activities, symbolic play and psychomotor activities.
   p3: |-
-    The location of the daycare school allows to divide childrens into different age ranges. In every room there's a place for changing children.
-    Every environment is designed to promote social activities and autonomy of every child, it's child-friendly and well suited for the child age.
+    The layout of the daycare allows us to divide children by age group, and every room has its own changing area.
+    Every space is designed to encourage socialization and independence, and is child-sized and suited to the children's age.
   p4: |-
-    The daycare contains an external garden equipped with several outdoor games and an internal kitchen where we prepare fresh meals every day.
+    The daycare has an outdoor garden equipped with several play structures, and an in-house kitchen where fresh meals are prepared every day.
 
 
 method:
   p1: |-
-    The child occupies a central position and, in its uniqueness, is a bearer of strong potential.
-    The adult's job is to offer adequate spaces for the expression of intuition and imagination.
-    Children learn within the relationship between peers and with the adult who stands in a perspective of listening and observation.
-    The daycare must be thought of as a place to build the right conditions for learning, within which children can be
+    The child is at the center, and each child, in their uniqueness, has great potential.
+    The adult's role is to offer the right spaces for intuition and imagination to flourish.
+    Children learn through their relationships with each other and with adults who listen and observe.
+    The daycare is a place designed to create the right conditions for learning, where children can be
     welcomed and helped to grow.
   p2: |-
     "The child is like a traveler who observes new things and tries to understand the unknown language of those around him. We adults are the guides of these travelers who make their entry into human life..."
     <br/>
     Maria Montessori.
   p3: |-
-    The child must have the opportunity to express his full potential within a well-organized environment and detailed planning.
-    The better the quality of the gaming opportunities offered, the more enjoyable the experience will be for both the adult and the child.
+    Children should be able to express their full potential in a well-organized environment, with carefully planned activities.
+    The better the play opportunities on offer, the more enjoyable the experience will be for both the adult and the child.
   p4: |-
-    Within the daycare, the child must create secure and stable relationships with a figure of
-    reference that takes care of him.
-    The good numerical ratio between educators and children is the key element that guarantees
-    the quality of a daycare, the organization of the school ensures regular occasions for care
-    in which the educator pays personal attention to each individual child.
+    At the daycare, each child needs to build a secure and stable relationship with a
+    caregiver who looks after them.
+    A good ratio of educators to children is the key to a high-quality daycare.
+    Our organization ensures regular moments of care
+    in which the educator gives personal attention to each child.
   p5: |-
-    An American research has shown that children included in nursery programs with more careful educators
-    have a better linguistic and cognitive development and
-    they have a better social life. The organization in sections allows the educator
-    to be careful to the playing opportunities appropriate for their age.
+    Research in the United States has shown that children in daycare programs with more attentive educators
+    show better language and cognitive development
+    and better social skills. Organizing children into groups allows the educators
+    to focus on play opportunities suited to the children's age.
   p6: |-
-    The section for younger children combines intimacy and spaciousness, to allow children who already move to use
-    a suitable surface and to guarantee to the little ones a comfortable space where to play and rest.
-    In the first year of life the child understands the world through his senses, so it will be important to help him in the development
-    of motility and ability to manipulate, to make him an active subject in the understanding of the world.
+    The room for the youngest children combines intimacy and space, giving children who are starting to move around
+    enough room, and giving the little ones a comfortable space to play and rest.
+    In the first year of life, children discover the world through their senses, so it is important to support the development
+    of their motor and manipulation skills and help them become active explorers of the world around them.
 
 work:
-  p1: If working with children is the best thing in the world for you, you can send us your CV and we'll evaluate it.
-  p2: In this moment our staff is complete, but we have some <strong>open positions for internships</strong> in our daycare school.
+  p1: If working with children is the best thing in the world for you too, send us your CV and we'll consider your application.
+  p2: At the moment our staff is complete, but we have some <strong>internship positions available</strong> at our daycare.
   p3: Send your CV to
-  p4: "specifying your availability for an internship."
+  p4: "stating your availability for an internship."
 
 
 
 workshops:
-  p1: "From Monday to Friday there are <strong>two structured workshops per day</strong>. Structured laboratories are all those activities that are coordinated by an adult who explains to the children the activity they are going to do together."
-  p2: "Each laboratory is designed as a game that allows learning by letting the child experience freedom and autonomy. Here is a list of the main structured laboratories:"
+  p1: "From Monday to Friday there are <strong>two structured workshops every day</strong>. Structured workshops are activities led by an adult, who coordinates them and explains to the children what they are going to do together."
+  p2: "Each workshop is designed as a game that encourages learning, letting children experience freedom and independence. Here are our main structured workshops:"
   manipolazione:
-    title: "Manipulation Laboratory"
-    text: "Using pongo, salt dough. The manipulation activity responds to many children's needs, stimulates his creativity, develops sensory, motor, cognitive and expressive skills, promotes eye-hand coordination and develops fine manual skills."
+    title: "Manipulation Workshop"
+    text: "Play dough and salt dough. Manipulation meets many of children's needs: it stimulates their creativity, develops sensory, motor, cognitive and expressive skills, and improves hand-eye coordination and fine motor skills."
   travasi:
-    title: "Decanting Laboratory"
-    text: "A wide range of containers of different shapes and materials to be filled and emptied with different types of pasta, legumes and rice."
+    title: "Pouring Workshop"
+    text: "A wide range of containers of different shapes and materials, to be filled and emptied with different types of pasta, legumes and rice."
   puzzle:
-    title: "Cognitive Laboratory"
-    text: "Cognitive games allow the child to stimulate assertive and mnemonic abilities. For this purpose we use puzzles, objects joining and images of everyday life to do games of image association."
+    title: "Cognitive Workshops"
+    text: "Cognitive games stimulate children's attention and memory. For this purpose we use puzzles, shape sorters with objects and pictures from everyday life, and picture-matching games."
   libri:
-    title: "Book Reading"
-    text: "Telling fairy tales and letting children interpret the different characters that populate books allow the child to develop imagination."
+    title: "Story Time"
+    text: "Telling fairy tales and letting children act out the characters in the books helps them develop their imagination."
   teatrino:
-    title: "The \"Theater\""
-    text: "Educators perform the most beautiful fairy tales through the use of puppets and the little theater. This is an important moment of exchange between adult and child who actively participates in the construction of the story."
+    title: "The Puppet Theater"
+    text: "Our educators act out the most beautiful fairy tales with puppets and our little theater. It is an important moment of exchange between adult and child, as the children actively take part in building the story."
   pittura:
-    title: "Painting Laboratory"
-    text: "Using the brush or finger painting."
+    title: "Painting Workshop"
+    text: "Brush and finger painting."
   creativo:
-    title: "Creative Laboratory"
-    text: "Use of fabrics, buttons, zippers."
+    title: "Creative Workshop"
+    text: "Fabrics, buttons and zippers."
   cucina:
-    title: "Cooking Laboratory"
-    text: "During the cooking workshop, the children prepare pizza, pasta and biscuits starting from the dough until everything is baked."
+    title: "Cooking Workshop"
+    text: "During the cooking workshop, children make pizza, pasta and cookies, from preparing the dough to putting it in the oven."
   psicomotricita:
-    title: "Psychomotricity"
-    text: "Once a week there is a psychomotricity laboratory which can be performed outdoor (in the garden) or in the classroom. Knowing how to move in space and knowing your possibilities is a fundamental objective for this age group. Children in small groups can try different psychomotricity paths based on their acquired skills."
+    title: "Psychomotor Activities"
+    text: "Once a week we hold a psychomotor session, outdoors in the garden or in the classroom. Learning to move in space and discovering what their bodies can do is a key goal at this age. In small groups, children try out different movement courses based on the skills they have acquired."
   musica:
-    title: "Music Laboratory"
-    text: "Music, like all artistic disciplines, is an expressive language that, especially in the first years of life, reaches the essence of the child even before verbal language. For this reason, as early as infancy, we have the opportunity to interact with the child through music that is truly conceived as an opportunity for emotional, physical (gestural) and social growth."
+    title: "Music Workshop"
+    text: "Music, like all the arts, is an expressive language that, especially in the first years of life, reaches the heart of the child even before spoken language. That's why, from early infancy, we can interact with children through music, as a real opportunity for emotional, physical (gestural) and social growth."
   esterni:
     title: "Outdoor Activities"
-    text: "The structure is equipped with a very spacious outdoor garden (150 square meters), which offers the possibility of doing several external laboratories including gardening, water games and the use of small swimming pools in summer for bathing."
+    text: "The daycare has a very spacious outdoor garden (150 square meters), where we offer several outdoor activities, including gardening, water play and small paddling pools in the summer."
 
 bilingual:
-  p1: The child from 1 to 3 years is still in the phase of learning his primary language and for this reason his brain has a remarkable elasticity. If the child already comes into contact with a foreign language and starts playing with it, he will have the opportunity to learn the differences between the sounds of the two languages in a spontaneous and natural way, all at an age when nothing is experienced as a task but as pure fun.
-  p2: At the daycare "I Bambini del Circo Massimo", childrens will be followed by professtional educators who drive the execution of some daily activities using the English language.
+  p1: Between 1 and 3 years of age, children are still acquiring their mother tongue, and for this reason their brain is remarkably flexible. When children come into contact with a foreign language at daycare and start playing with it, they can learn the differences between the sounds of the two languages spontaneously and naturally, at an age when nothing feels like a task and everything is pure fun.
+  p2: At "I Bambini del Circo Massimo", children are looked after by specialized educators who run some of the daily activities in English.
 
 pediatrician:
   p1: The daycare includes medical examination for all children (with parental authorization), at least once a month. The visits are carried out by Dr. Marina De Angelis.
@@ -362,61 +361,62 @@ pediatrician:
 
 
 kitchen:
-  p1: "The daycare is equipped with a professional, all-steel interior kitchen. The cook, in possession of the HACCP certification, prepares the morning snacks, lunch and afternoon snacks."
-  p2: "Our snack includes: yogurt, pureed fruit (apple, pear, banana), ciambellone prepared by the cook, milk with cereals, rice cakes, crackers, biscuits with jam."
-  p3: "Our diet requires that the child takes all the nutrients every day in adequate quantities. Approximately 15% of proteins, 30% of fats and 60% of carbohydrates are expected. So our food model includes lots of fruit and vegetables, together with cereals and legumes, fish, meat and eggs."
+  p1: "The daycare has a professional, all-steel in-house kitchen. Our cook, who holds an HACCP certificate, prepares the morning snack, lunch and the afternoon snack."
+  p2: "Our snacks include yogurt, blended fruit (apple, pear, banana), homemade ciambellone (a traditional Italian cake), milk with cereal, rice cakes, crackers and rusks with jam."
+  p3: "Our menus make sure that children get all the nutrients they need every day, in the right amounts: roughly 15% protein, 30% fat and 55% carbohydrates. That's why our meals include plenty of fruit and vegetables, along with grains and legumes, fish, meat and eggs."
 
 
 rent:
-  p1: "It's possible to rent the 120 sm garden and / or the rooms with parquet flooring of the daycare school on <strong> Saturday and Sunday at any time </strong>, or during <strong> weekdays after 17:30 </strong>."
-  p2: "The structure is suitable for hosting (and has already hosted in the past) activities such as the following:"
+  p1: "You can rent the 120 square meter garden and/or the indoor rooms with parquet floors on <strong>Saturdays and Sundays at any time</strong>, or on <strong>weekdays after 5:30 PM</strong>."
+  p2: "The space is suitable for activities such as the following, and has already hosted many of them:"
   items:
-    i1: Yoga courses (adults and children)
-    i2: Pilates courses
+    i1: Yoga classes (adults and children)
+    i2: Pilates classes
     i3: Birthday parties
-    i4: Childbirth preparation courses
-    i5: Language courses (adults and children)
-    i6: Psychomotricity courses
-    i7: Pediatric first aid courses and BLSD
-    i8: Breastfeeding and weaning training courses
-    i9: Muscle awakening courses
-  p3: For any other information and to know the availability of the structure, <strong>contact us immediately ...</strong>
+    i4: Childbirth preparation classes
+    i5: Language classes (adults and children)
+    i6: Psychomotor activity classes
+    i7: Pediatric first aid and BLSD courses
+    i8: Breastfeeding and weaning courses
+    i9: Gentle workout classes
+  p3: For more information and to check availability, <strong>contact us now!</strong>
 
 inclusion:
-  p1: The adaptation phase is a particularly delicate period. The child arrives in an environment that he does not know and is expected to relate to
-    unknown adults and children. For this reason it is important that the adaptation phase is gradual and serene.
-  p2: During the first days the parent will be required to accompany the child in the class in which the other children and the educator of reference are present. The child will thus be able to get to know the surrounding environment and the educator can always count on parent's presence in times of stress. The parent and the child are bound by an invisible thread which is one of the manifestations of the attachment bond. Gradually the child and educator will establish a bond of trust and affection and the parent can be every day less present.
-  p3: It's important that the educator and the parent talk about what is happening to give a meaning to the child's practical experience. The more the adult is serene and shows trust in the environment and in the educator, the more the child will feel that he is in a safe place.
-  p4: Another fundamental thing is to say goodbye the child at the time of leaving and to verbalize that the mother and father go to work but they will return back to take him home. The child must feel clarity and serenity in the message that the adult sends. Our model of adaptation ends in about two weeks. It is very important not to force the children and respect their pace.
-  p5: The child can bring a teddy bear or a game to which he is particularly attached, it acts as a "transitional object" and creates a sort of bridge between the daycare school and the house, having the function of comforting the child in times of stress.
+  p1: Settling in is a particularly delicate time. Children arrive in a place they don't know and have to get used to
+    adults and children they have never met. That's why it is important for settling in to be gradual and calm.
+  p2: During the first days, parents are asked to stay with their child in the classroom, together with the other children and the key educator. This way the child can get to know the new surroundings and the educator, while still being able to count on the parent's presence in moments of stress. Parent and child are linked by an invisible thread, one of the signs of attachment. Gradually, child and educator build a bond of trust and affection, and the parent can step back little by little.
+  p3: It's important for the educator and the parent to put into words what is happening, to give meaning to the child's experience. The calmer the adult is, and the more they show trust in the place and in the educators, the more the child will feel safe.
+  p4: Another key moment is saying goodbye to the child when you leave and explaining that mom or dad is going to work but will come back to pick them up. The child needs to feel that the message is clear and calm. Our settling-in period usually lasts about two weeks, but it is very important not to rush and to respect each child's pace.
+  p5: Children can bring a teddy bear or a toy they are particularly attached to. It works as a "transitional object", a sort of bridge between daycare and home that comforts the child in moments of stress.
 
 day:
-  t1: 7.30 - 9.30 Welcoming
-  p1: Welcoming means to meet, listen, reassure, contain and verbalize emotions. In the delicate moment of entrance, we try to offer understanding and support to both mother and child, obviously in different forms. It is impossible to welcome a child without welcoming his parents, his family and his story. Children are welcomed at the entrance by the educator, in the lobby there are holes to leave the child's personal items and a small box in which to put the shoes before wearing non-slip socks or slippers for the daycare school.
+  t1: 7.30 - 9.30 Welcome
+  p1: Welcoming means meeting, listening, reassuring, holding and putting emotions into words. In this delicate moment we try to offer understanding and support to both parent and child, in different ways. It is impossible to welcome a child without welcoming their parents, their family and their story. Children are welcomed at the entrance by an educator. Here there are cubbies for each child's belongings and a small box where they leave their shoes and put on non-slip socks or daycare slippers.
   t2: 9.30 - 10.00 Snack
-  p2: For the time of the snack we move into the big hall. The younger children are taken by the educators while the older ones eat autonomously. Snacks are provided by the daycare school.
-  t3: 10.00 - 11.00 Activities and Laboratories
+  p2: Snack time takes place in the main hall. The youngest children are fed by the educators, while the older ones eat on their own. Snacks are provided by the daycare.
+  t3: 10.00 - 11.00 Play and Workshops
   p3: |-
-    Every day the spaces of the daycare are purposely arranged to allow all children to freely choose what, where and how to play with whom. The spaces are communicating and an educator is always present in every room.
+    Every day the daycare spaces are specially arranged so that all children can freely choose what to play with, where, how and with whom.
+    The rooms are connected, and an educator is always present in each room.
 
-    These are the moments of playing, prepared by educators according to certain criteria:
-  i1: "Variety: during the year various materials and games are proposed;"
-  i2: "Congruence with age and progression: the materials and activities follow a logic of increasing complexity, in relation to the development of children;"
-  i3: "Regularity: all moments of activity are made recognizable to the child because they are proposed consistently;"
-  i4: "Social interactivity: in relation to the skills of each age, all activities aim to facilitate communication and exchanges between peers."
+    These play times are planned by the educators according to a few criteria:
+  i1: "Variety: different materials, games and activities are offered throughout the year;"
+  i2: "Age-appropriateness and progression: materials and activities become gradually more complex, following the children's development;"
+  i3: "Routine: activities are offered regularly, so that children can recognize them;"
+  i4: "Social interaction: in line with the skills of each age, all activities aim to encourage communication and exchanges between peers."
   t4: 11.00 - 11.20 Changing
-  p4: This moment is dedicated to body care. Each child is accompanied to the bathroom individually to encourage all that variety of attitudes and attentions that he needs in this delicate and pleasant moment.
-  p4-2: In fact, we believe that the tone of voice, the way the child is supported on the changing table, the gestures and looks that are exchanged during the "change" are crucial to establishing a climate of trust, complicity and affection between the two.
+  p4: This moment is dedicated to body care. Each child is taken to the bathroom individually, to give them all the care and attention they need in this delicate and pleasant moment.
+  p4-2: We believe that the tone of voice, the way the child is laid on the changing table, and the gestures and looks exchanged during changing are key to building a climate of trust, closeness and affection between the two.
   t5: 11.30 - 12.00 Lunch
-  p5: "Lunch is the time for socializing for children. This moment is made more fun by the figure of the \"waiter\": every day two children are chosen on a rotating basis and they'll bring the dishes to the other children who are waiting on the table."
-  p5-2: The role of the waiter allows the children to actively participate in the meal and helps to create a serene atmosphere.
-  t6: 12.30 - 14.30 Sleeping
-  p6: The children who stay at the daycare school to sleep are accompanied by the educators in the sleeping room. Before going to sleep, the educator sings some songs or read a fable to reconcile the moment of sleep, then children go to sleep all together. Each child has his own fixed place and easily recognizes it also because of the sheet that is brought from home.
+  p5: "Lunch is a time for sharing and socializing. It is made even more fun by the role of the \"waiter\": every day two children take turns serving the dishes to the others, who wait at the table."
+  p5-2: Being the waiter lets children take an active part in the meal and helps create a calm atmosphere.
+  t6: 12.30 - 14.30 Nap Time
+  p6: Children who nap at the daycare are taken to the nap room by the educators. Before going to sleep, the educators sing songs or read a story to help them settle, and then everyone goes to sleep together. Each child always has the same place and recognizes it easily, also thanks to the sheet brought from home.
   t7: 15.30 - 16.00 Afternoon snack
-  t8: 15.30-18.30 Afternoon activities
-  p8: Free playing activities, out in the garden when possible. Reading and cognitive games.
-  t9: Reunion
-  p9: The exit times are 15.30, 16.30, 17.30, 18.30. For children who do not sleep in the daycare school, the first exit time is at 12.30.
+  t8: 16.00 - 18.30 Afternoon activities
+  p8: Free play, time in the garden when possible, reading and cognitive games.
+  t9: Pick-up
+  p9: Pick-up times are 15.30, 16.30, 17.30 and 18.30. For children who don't nap at the daycare, the first pick-up time is 12.30.
 
 promotion:
   2019:
@@ -432,8 +432,8 @@ promotion:
     p4: "Come to meet us on <strong>July 6, 2019, from 4pm to 7pm!</strong>"
 
 messages:
-  thank-you: "Thank you for contacting us. We'll send a copy of this message to the mail address you specified."
-  check-mail-1: "Check your mailbox later today"
-  check-mail-2: ", we'll reply as soon as possible."
-  check-mail-2-sub: ", usually we reply in a few hours. We may contact you via phone if you left your number."
+  thank-you: "Thank you for contacting us. We'll send a copy of your message to the email address you provided."
+  check-mail-1: "Please check your inbox later"
+  check-mail-2: ": we'll reply as soon as possible."
+  check-mail-2-sub: ": we usually reply within a few hours. We may also call you if you left your number."
   see-you: "See you soon!"

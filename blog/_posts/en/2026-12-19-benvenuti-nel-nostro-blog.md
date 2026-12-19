@@ -3,13 +3,13 @@ title: "Growing up together: welcome to our blog"
 description: "A space for families about how children grow from 0 to 3: development, emotions, sleep, language and practical advice."
 author: Elena Ierace
 image: /blog/images/2026-12-19-benvenuti-nel-nostro-blog/copertina.jpg
-image_alt: "Illustration of an open book with colourful balloons flying out of it, next to a circus tent and a stack of books"
+image_alt: "Illustration of an open book with colorful balloons flying out of it, next to a circus tent and a stack of books"
 draft: false
 ---
 
 Dear families,
 
-welcome to our blog! The first three years of life are an extraordinary time: in just a few months children learn to move, to communicate, to recognise their emotions and to be with others. Every day brings a new achievement and, often, a few questions too.
+welcome to our blog! The first three years of life are an extraordinary time: in just a few months children learn to move, to communicate, to recognize their emotions and to be with others. Every day brings a new achievement and, often, a few questions too.
 
 We created this space to walk alongside you on this journey and to share what we know about how little ones grow.
 
@@ -35,7 +35,7 @@ Our articles are written by the directors and our [educational team](/en/educati
 
 ## An important note
 
-Our articles offer general information and do not replace the advice of your paediatrician or a specialist. If something worries you, always talk to them.
+Our articles offer general information and do not replace the advice of your pediatrician or a specialist. If something worries you, always talk to them.
 
 ## In Italian and English
 

@@ -9,13 +9,13 @@ draft: false
 
 Care famiglie,
 
-benvenute nel nostro blog! I primi tre anni di vita sono un periodo straordinario: in pochi mesi i bambini imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Ogni giorno porta una conquista nuova e, spesso, anche qualche domanda.
+benvenute nel nostro blog! I primi tre anni di vita sono un periodo straordinario: in poco tempo i bambini imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Ogni giorno porta una conquista nuova e, spesso, anche qualche domanda.
 
-Abbiamo creato questo spazio per accompagnarvi lungo questo percorso e condividere con voi quello che sappiamo sulla crescita dei più piccoli.
+Abbiamo creato questo spazio per accompagnarvi lungo il cammino e condividere con voi quello che sappiamo sulla crescita dei più piccoli.
 
 ## Perché un blog sulla crescita
 
-Nel nostro lavoro con i bambini e con le famiglie ci sentiamo fare spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Sono domande importanti, che meritano risposte chiare e rassicuranti.
+Nel nostro lavoro con i bambini e con le famiglie ci vengono rivolte spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Sono domande importanti, che meritano risposte chiare e rassicuranti.
 
 Qui troverete spunti basati sulla nostra esperienza di psicologhe, psicoterapeute ed educatrici, spiegati in modo semplice e pensati per la vita di tutti i giorni.
 
@@ -23,7 +23,7 @@ Qui troverete spunti basati sulla nostra esperienza di psicologhe, psicoterapeut
 
 - **Le tappe dello sviluppo**: cosa aspettarsi mese dopo mese, ricordando che ogni bambino ha i suoi tempi.
 - **Emozioni e relazioni**: l'attaccamento, i momenti di separazione, la frustrazione e i capricci.
-- **Il sonno**: la routine della nanna, i risvegli notturni e qualche accorgimento per dormire meglio, bambini e genitori.
+- **Il sonno**: la routine della nanna, i risvegli notturni e qualche accorgimento per far dormire meglio bambini e genitori.
 - **Linguaggio e bilinguismo**: come nascono le prime parole e come i più piccoli imparano due lingue insieme.
 - **Gioco e autonomia**: perché giocando i bambini imparano, e come sostenere le loro prime conquiste.
 - **Alimentazione**: lo svezzamento, il rapporto con il cibo e il pasto come momento di scoperta.
@@ -33,7 +33,7 @@ Qui troverete spunti basati sulla nostra esperienza di psicologhe, psicoterapeut
 
 A scrivere saranno le titolari e il nostro [gruppo educativo](/gruppo-educativo/). Ogni articolo è firmato da chi lo ha scritto, così saprete sempre a chi rivolgervi se volete approfondire.
 
-## Una premessa importante
+## Una precisazione importante
 
 Gli articoli offrono informazioni generali e non sostituiscono il parere del pediatra o di uno specialista. Se qualcosa vi preoccupa, parlatene sempre con loro.
 

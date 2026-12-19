@@ -1,10 +1,10 @@
-title: I Bambini Del Circo Massimo
+title: I Bambini del Circo Massimo
 
 info:
   opening_hours: "Lun-Ven 7:30 - 18:30"
 
 cookie:
-  desc: Noi e terze parti usiamo cookie per funzionalità tecniche e, con il tuo consenso, anche per altre finalità statistiche e di profilazione descritte nella Cookie Policy. Puoi liberamente prestare il tuo consenso cliccando sul pulsante \"Accetta\". Cliccando sul pulsante \"Continua senza accettare\" acconsenti invece all'uso dei soli cookie tecnici.
+  desc: Noi e terze parti usiamo cookie per funzionalità tecniche e, con il tuo consenso, anche per altre finalità statistiche e di profilazione descritte nella Cookie Policy. Puoi liberamente prestare il tuo consenso cliccando sul pulsante "Accetta". Cliccando sul pulsante "Continua senza accettare" acconsenti invece all'uso dei soli cookie tecnici.
   allow: Accetta
   deny: Continua senza accettare
 
@@ -92,7 +92,7 @@ blog:
   written_by: Scritto da
   follow: "Seguiteci o scriveteci:"
   draft_title: "Bozza:"
-  draft_banner: "questa è un'anteprima, l'articolo non è ancora pubblicato e non compare nel blog né nella home page."
+  draft_banner: "questa è un'anteprima. L'articolo non è ancora pubblicato e non compare nel blog né nella home page."
   draft_built_at: "Anteprima generata il"
   months:
     m1: gennaio
@@ -156,14 +156,14 @@ home:
     da parte di educatrici specializzate, è parte integrante dell'offerta formativa per i bambini di tutte le età.
   p2: |-
     La struttura è distribuita su un unico livello di circa 220 mq interni e 150 mq esterni. Lo spazio interno è costituito
-    dall'Accoglienza, da un salone polivalente dedicato ai pasti ed alle attività espressive quotidiane. 
+    dall'accoglienza e da un salone polivalente dedicato ai pasti e alle attività espressive quotidiane. 
     Lo spazio dedicato ai lattanti è suddiviso in un'area gioco e in un'area dedicata al sonno. Sono presenti tre ampie stanze polivalenti per attività espressive,
     gioco simbolico e psicomotricità.
   p3: |-
     La conformazione del nido permette di suddividere i bimbi in base alle diverse fasce di età e in ogni stanza è annesso un angolo cambio. Ogni ambiente è predisposto
     e studiato per promuovere la socializzazione e l'autonomia dei bambini. Tutte le classi sono a misura di bambino e adatte alla loro età.
   p4: |-
-    L'asilo nido dispone di un giardino esterno attrezzato di diversi giochi di 150 mq circa. Nell'asilo nido è presente la cucina interna.
+    L'asilo nido dispone di un giardino esterno di circa 150 mq, attrezzato con diversi giochi. Nell'asilo nido è presente la cucina interna.
   why: Perché sceglierci?
   services:
     s1:
@@ -180,15 +180,15 @@ home:
       icon: "fa-clock-o"
     s4:
       title: Formazione continua
-      description: Il personale segue corsi di aggiornamento di primo soccorso e disostruzione pediatrica, HACCP, sicurezza.
+      description: Il personale segue corsi di aggiornamento su primo soccorso e disostruzione pediatrica, HACCP e sicurezza.
       icon: "fa-pencil"
     s5:
       title: Alimentazione sana
-      description: I nostri menù sono preparati dalla nostra cuoca ogni giorno ed elaborati da una nutrizionista.
+      description: I nostri pasti sono preparati ogni giorno dalla nostra cuoca, secondo menù elaborati da una nutrizionista.
       icon: "fa-cutlery"
     s6:
       title: Laboratorio di Musica
-      description: I bimbi frequentano corsi di musica con metodo Gordon, seguiti da un'insegnante esperta.
+      description: I bimbi seguono corsi di musica con il metodo Gordon, tenuti da un'insegnante esperta.
       icon: "fa-music"
     
     
@@ -219,7 +219,7 @@ contacts:
   placeholders:
     name: Nome e Cognome (es. Mario Rossi) *
     email: Indirizzo Email (es. mario.rossi@gmail.com) *
-    phone: Telefono (es. 333444555 oppure +33 333444555)
+    phone: Telefono (es. 333444555 oppure +39 333444555)
     message: Scrivi qui il tuo messaggio *
   reason:
     select: "- seleziona un motivo -"
@@ -233,7 +233,7 @@ contacts:
   reaching: Come raggiungere la struttura
   location:
     p1: L'asilo nido si trova in <strong>via del Circo Massimo 9</strong>, all'incrocio tra via del Circo Massimo e viale Aventino (di fronte alla FAO), ed è situato a due passi dall'uscita della stazione della metro B "Circo Massimo".
-    p2: L'asilo è facilmente raggiungibile in pochi minuti attraverso i mezzi pubblici
+    p2: "L'asilo è facilmente raggiungibile in pochi minuti con i mezzi pubblici:"
     metro: <strong>Metro B:</strong> a pochi minuti dalle fermate di <strong>Marconi, Basilica S. Paolo, Garbatella, Piramide, (Circo Massimo), Colosseo, Cavour, Termini, Castro Pretorio e Policlinico.</strong>
     tram: <strong>Tram nr. 3:</strong> a poche fermate da <strong>San Giovanni, Manzoni, via Labicana, via Merulana, (Circo Massimo), viale Aventino, via Marmorata, Porta Portese e Trastevere.</strong>
 
@@ -246,11 +246,11 @@ sentence:
 
 
 group:
-  p1: L'asilo nido "I Bambini del Circo Massimo" è un servizio socio educativo gestito da tre titolari con i titoli del settore.
-  p2: <strong>Giulia Papini</strong>, titolare e coordinatrice, <mark>laureata in Psicologia dell'Infanzia e della Famiglia e specializzata in Psicoterapia Familiare</mark>. Si occupa del coordinamento delle attività quotidiane e dei laboratori esterni e definizione del progetto pedagogico.
+  p1: L'asilo nido "I Bambini del Circo Massimo" è un servizio socio-educativo gestito da tre titolari qualificate nel settore.
+  p2: <strong>Giulia Papini</strong>, titolare e coordinatrice, <mark>laureata in Psicologia dell'Infanzia e della Famiglia e specializzata in Psicoterapia Familiare</mark>. Si occupa del coordinamento delle attività quotidiane e dei laboratori esterni, e della definizione del progetto pedagogico.
   p3: <strong>Elena Ierace</strong>, titolare ed educatrice, <mark>laureata in Psicologia dell’Infanzia e della Famiglia e specializzata in Psicoterapia Familiare</mark>. Si occupa della gestione interna quotidiana delle diverse classi suddivise per fasce di età.
-  p4: <strong>Ginevra Papini</strong>, titolare ed educatrice, diplomata in Tecnico dei Servizi Sociali e <mark>specializzata come Educatrice Professionale e Consulente del Sonno</mark>. Si occupa dell'organizzazione delle attività, della cura dei bambini e supporta le famiglie come consulente del sonno.
-  p5: Tutte le educatrici che svolgono le attività quotidiane possiedono i titoli di studio richiesti, oltre una notevole esperienza con i bambini.
+  p4: <strong>Ginevra Papini</strong>, titolare ed educatrice, diplomata come Tecnico dei Servizi Sociali e <mark>specializzata come Educatrice Professionale e Consulente del Sonno</mark>. Si occupa dell'organizzazione delle attività, della cura dei bambini e supporta le famiglie come consulente del sonno.
+  p5: Tutte le educatrici che svolgono le attività quotidiane possiedono i titoli di studio richiesti, oltre a una notevole esperienza con i bambini.
 
 location:
   see-all: Guarda Tutte le Foto
@@ -260,20 +260,20 @@ location:
     da parte di educatrici specializzate, è parte integrante dell'offerta formativa per i bambini di tutte le età.
   p2: |-
     La struttura è distribuita su un unico livello di circa 220 mq interni e 150 mq esterni. Lo spazio interno è costituito
-    dall'Accoglienza, da un salone polivalente dedicato ai pasti ed alle attività espressive quotidiane. 
+    dall'accoglienza e da un salone polivalente dedicato ai pasti e alle attività espressive quotidiane. 
     Lo spazio dedicato ai lattanti è suddiviso in un'area gioco e in un'area dedicata al sonno. Sono presenti tre ampie stanze polivalenti per attività espressive,
     gioco simbolico e psicomotricità.
   p3: |-
     La struttura del nido permette di suddividere i bimbi in base alle diverse fasce di età e in ogni stanza è annesso un angolo cambio. Ogni ambiente è predisposto
-    e studiato per promuovere la socializzazione e l'autonomia dei bambini, ogni ambiente è a misura di bambino e adatto alla sua età.
+    e studiato per promuovere la socializzazione e l'autonomia dei bambini, ed è a misura di bambino e adatto alla loro età.
   p4: |-
-    L'asilo dispone di un giardino esterno attrezzato di diversi giochi di 150 mq circa. Nell'asilo nido è presente la cucina interna.
+    L'asilo dispone di un giardino esterno di circa 150 mq, attrezzato con diversi giochi. Nell'asilo nido è presente la cucina interna.
 
 
 method:
   p1: |-
-    Il bambino occupa una posizione centrale e nella sua unicità è portatore di forti potenzialità,
-    compito dell'adulto è quello di offrire spazi adeguati all'espressione dell'intuito e della fantasia.
+    Il bambino occupa una posizione centrale e nella sua unicità è portatore di forti potenzialità:
+    compito dell'adulto è offrire spazi adeguati all'espressione dell'intuito e della fantasia.
     I bambini apprendono all'interno della relazione tra pari e con l'adulto che si pone in un'ottica di ascolto e osservazione.
     Il nido deve essere pensato come luogo per costruire le giuste condizioni per l'apprendimento, all'interno del quale i bambini possano essere
     accolti e aiutati a crescere.
@@ -285,23 +285,23 @@ method:
   p3: |-
     Il bambino deve avere la possibilità di esprimere al massimo le proprie potenzialità
     all'interno di un ambiente ben organizzato e di una programmazione dettagliata.
-    Migliore sarà la qualità delle opportunità di gioco offerte più piacevole sarà l'esperienza
-    vissuta sia per l'adulto che per il bambino.
+    Migliore sarà la qualità delle opportunità di gioco offerte, più piacevole sarà l'esperienza
+    vissuta, sia per l'adulto sia per il bambino.
   p4: |-
     All'interno del nido il bambino deve creare relazioni sicure e stabili con una figura di
     riferimento che si prende cura di lui.
     Il buon rapporto numerico tra educatrici e bambini è l'elemento chiave che garantisce
-    la qualità di un nido, l'organizzazione del nido assicura regolari occasioni di accudimento
+    la qualità di un nido. L'organizzazione del nido assicura regolari occasioni di accudimento
     nelle quali l'educatrice presta un'attenzione personale ad ogni singolo bambino.
   p5: |-
     Una ricerca americana ha dimostrato che i bambini inclusi nei programmi dei nidi con educatrici
     più premurose hanno un migliore sviluppo linguistico e cognitivo e
-    hanno una migliore qualità sociale. L'organizzazione in sezioni permette all'educatrice
-    di essere attenta alle opportunità di gioco appropriate per la loro età.
+    migliori competenze sociali. L'organizzazione in sezioni permette all'educatrice
+    di essere attenta alle opportunità di gioco adatte all'età dei bambini.
   p6: |-
     La sezione dei bambini più piccoli deve coniugare intimità e spaziosità, per permettere ai bambini che si muovono di usufruire
     di una superficie adeguata e per garantire ai più piccoli uno spazio confortevole dove giocare e riposare.
-    Nel primo anno di vita il bambino conosce il mondo attraverso i sensi, sarà quindi importante aiutarlo nello sviluppo della motilità
+    Nel primo anno di vita il bambino conosce il mondo attraverso i sensi: sarà quindi importante aiutarlo nello sviluppo della motilità
     e della capacità di manipolazione e renderlo soggetto attivo nella conoscenza delle cose e del mondo.
 
 
@@ -314,9 +314,9 @@ work:
 
 
 workshops:
-  p1: Dal lunedì al venerdì sono previsti <strong>due laboratori strutturati al giorno</strong>. Per laboratori strutturati si intende tutte quelle attività in cui è previsto
+  p1: Dal lunedì al venerdì sono previsti <strong>due laboratori strutturati al giorno</strong>. Per laboratori strutturati si intendono tutte quelle attività in cui è previsto
     l'intervento dell'adulto che coordina e spiega ai bambini l'attività che andranno a fare insieme.
-  p2: "Il laboratorio è pensato come un gioco che permette l'apprendimento permettendo al bambino di sperimentare libertà e autonomia. Ecco un elenco dei principali laboratori strutturati:"
+  p2: "Il laboratorio è pensato come un gioco che favorisce l'apprendimento e permette al bambino di sperimentare libertà e autonomia. Ecco un elenco dei principali laboratori strutturati:"
   manipolazione:
     title: "Laboratorio di manipolazione"
     text: "Utilizzo del pongo, della pasta di sale. L'attività di manipolazione risponde a molti bisogni dei bambini, stimola la loro creatività, sviluppa competenze sensoriali, motorie, cognitive ed espressive, favorisce la coordinazione oculo-manuale e sviluppa la manualità fine."
@@ -325,13 +325,13 @@ workshops:
     text: "Il materiale messo a disposizione è composto da un'ampia gamma di contenitori di diversa forma e materiale da riempire e svuotare con pasta di diverso tipo, legumi, riso."
   puzzle:
     title: "Laboratori cognitivi"
-    text: "I giochi cognitivi permettono al bambino di stimolare le capacità assertive e mnemoniche. Utilizziamo a questo scopo i puzzle, gli incastri di oggetti e immagini della vita quotidiana, giochi di associazione di immagine."
+    text: "I giochi cognitivi permettono al bambino di stimolare le capacità attentive e mnemoniche. Utilizziamo a questo scopo i puzzle, gli incastri di oggetti e immagini della vita quotidiana, giochi di associazione di immagini."
   libri:
     title: "Lettura dei Libri"
-    text: "Raccontare le favole e lasciare interpretare ai bambini i diversi personaggi che popolano i libri permettono al bambino di sviluppare fantasia e immaginazione."
+    text: "Raccontare le favole e lasciare interpretare ai bambini i diversi personaggi che popolano i libri permettono ai bambini di sviluppare fantasia e immaginazione."
   teatrino:
     title: "Il \"Teatrino\""
-    text: "Le educatrici rappresentano le più belle favole attraverso l'utilizzo delle marionette e del Teatrino, questo è un importante momento di scambio tra adulto e bambino che partecipa attivamente alla costruzione della storia."
+    text: "Le educatrici rappresentano le più belle favole attraverso l'utilizzo delle marionette e del Teatrino: è un importante momento di scambio tra adulto e bambino, che partecipa attivamente alla costruzione della storia."
   pittura:
     title: "Laboratorio di Pittura"
     text: "Utilizzo del pennello o della pittura a dita."
@@ -349,12 +349,12 @@ workshops:
     text: "La musica, come tutte le discipline artistiche, è un linguaggio espressivo che, soprattutto nei primi anni di vita, arriva all'essenza del bambino ancor prima del linguaggio verbale. Per questo motivo, già dalla primissima infanzia, abbiamo la possibilità di interagire con il bambino attraverso la musica pensata davvero come occasione di crescita emotiva, fisica (gestuale) e sociale."
   esterni:
     title: "Laboratori Esterni"
-    text: "La struttura è fornita di un giardino esterno molto spazioso (150 mq), che offre la possibilità di fare diversi laboratori esterni tra cui il giardinaggio, i giochi con l'acqua e l'utilizzo di piccole piscine d'estate per fare il bagno."
+    text: "La struttura è dotata di un giardino esterno molto spazioso (150 mq), che offre la possibilità di fare diversi laboratori esterni tra cui il giardinaggio, i giochi con l'acqua e l'utilizzo di piccole piscine d'estate per fare il bagno."
 
 
 bilingual:
-  p1: Il bambino da 1 a 3 anni è ancora nella fase dell'acquisizione della sua lingua madre e proprio per questo il suo cervello possiede un'elasticità notevole. Se il bambino già dal Nido entra in contatto con una lingua straniera ed inizia a giocare con essa, avrà la possibilità di apprendere in modo spontaneo e naturale le differenze tra i suoni delle due lingue, il tutto in un'età in cui nulla è vissuto come un compito ma bensì come puro divertimento. 
-  p2: All'asilo nido "I Bambini del Circo Massimo", i bambini saranno seguiti da educatrici specializzate che permetteranno, quotidianamente, l'esecuzione di alcune delle attività previste in lingua Inglese.
+  p1: Il bambino da 1 a 3 anni è ancora nella fase dell'acquisizione della sua lingua madre e proprio per questo il suo cervello possiede un'elasticità notevole. Se il bambino già dal Nido entra in contatto con una lingua straniera e inizia a giocare con essa, avrà la possibilità di apprendere in modo spontaneo e naturale le differenze tra i suoni delle due lingue, il tutto in un'età in cui nulla è vissuto come un compito, ma come puro divertimento. 
+  p2: All'asilo nido "I Bambini del Circo Massimo", i bambini saranno seguiti da educatrici specializzate che ogni giorno svolgeranno alcune delle attività in lingua inglese.
 
 pediatrician:
   p1: L'asilo prevede la visita medica di tutti i bimbi (con autorizzazione dei genitori), almeno una volta al mese. Le visite vengono effettuate dalla dott.ssa Marina De Angelis.
@@ -375,8 +375,8 @@ kitchen:
   p1: L'asilo è dotato di una cucina interna di tipo professionale interamente in acciaio.
     La cuoca, in possesso della certificazione HACCP, prepara le merende della mattina, il pranzo e la merenda del pomeriggio.
   p2: "La nostra merenda prevede: yogurt, frutta frullata (mela, pera, banana), ciambellone preparato dalla cuoca, latte con cereali, gallette di riso, crackers, fette biscottate con marmellata."
-  p3: La nostra dieta prevede che il bambino assuma ogni giorno tutti i principi alimentari in quantità adeguate,
-    indicativamente si prevede un apporto del 15% di proteine, del 30% di grassi e del 60% di carboidrati.
+  p3: La nostra dieta prevede che il bambino assuma ogni giorno tutti i principi nutritivi in quantità adeguate.
+    Indicativamente si prevede un apporto del 15% di proteine, del 30% di grassi e del 55% di carboidrati.
     Quindi il nostro modello alimentare prevede tanta frutta e verdura, accompagnata da cereali e legumi, pesce, carne e uova.
 
 
@@ -392,41 +392,41 @@ rent:
     i5: Corsi di lingua (adulti e bambini)
     i6: Corsi di psicomotricità
     i7: Corsi di primo soccorso pediatrico e BLSD
-    i8: Corsi di formazione allattamento al seno e svezzamento
+    i8: Corsi di formazione su allattamento al seno e svezzamento
     i9: Corsi di risveglio muscolare
   p3: Per qualsiasi altra informazione e per conoscere le disponibilità della struttura, <strong>contattaci subito...</strong>
 
 
 inclusion:
-  p1: La fase di inserimento/ambientamento è un periodo particolarmente delicato, il bimbo arriva in un ambiente che non conosce e dovrà relazionarsi
+  p1: La fase di inserimento/ambientamento è un periodo particolarmente delicato. Il bimbo arriva in un ambiente che non conosce e dovrà relazionarsi
     con adulti e bambini che gli sono sconosciuti. Proprio per tale motivo è importante che l'ambientamento sia graduale e sereno.
   p2: Nei primi giorni verrà richiesto al genitore di accompagnare il bimbo all'interno della classe in cui sono presenti gli altri bimbi e
     l'educatrice di riferimento. Il bambino avrà così modo di conoscere l'ambiente circostante e l'educatrice potendo sempre contare sulla
-    presenza del genitore nei momenti di stress. Il genitore ed il bambino sono legati da un filo invisibile che è una delle manifestazioni
-    del legame di attaccamento, gradualmente bambino ed educatrice instaureranno un legame di fiducia e di affetto per cui il genitore potrà essere
+    presenza del genitore nei momenti di stress. Il genitore e il bambino sono legati da un filo invisibile che è una delle manifestazioni
+    del legame di attaccamento. Gradualmente bambino ed educatrice instaureranno un legame di fiducia e di affetto per cui il genitore potrà essere
     sempre meno presente.
-  p3: É importante che educatrice e genitore verbalizzino ciò che sta accadendo per dare un senso all'esperienza pratica del bambino, più l'adulto è sereno e manifesta
-    fiducia nell'ambiente e nelle educatrici e più il bambino sentirà di essere in un posto sicuro.
-  p4: Un'altra cosa fondamentale è salutare il bimbo al momento del distacco e verbalizzare che la mamma o il papà vanno a lavoro ma torneranno a prenderlo,
-    il bambino deve sentire chiarezza e serenità nel messaggio che invia l'adulto. Il nostro modello di ambientamento prevede che si concluda in circa due settimane,
+  p3: È importante che educatrice e genitore verbalizzino ciò che sta accadendo per dare un senso all'esperienza pratica del bambino. Più l'adulto è sereno e manifesta
+    fiducia nell'ambiente e nelle educatrici, più il bambino sentirà di essere in un posto sicuro.
+  p4: Un'altra cosa fondamentale è salutare il bimbo al momento del distacco e verbalizzare che la mamma o il papà vanno al lavoro ma torneranno a prenderlo.
+    Il bambino deve sentire chiarezza e serenità nel messaggio che invia l'adulto. Il nostro modello di ambientamento prevede che si concluda in circa due settimane;
     è molto importante comunque non forzare i tempi e rispettare i ritmi del bambino.
-  p5: Il bimbo potrà portare al nido un orsacchiotto o un gioco a cui è particolarmente legato, esso ha la funzione di “oggetto transizionale” e crea una sorta di ponte tra nido e casa avendo la funzione di consolare il bambino nei momenti di stress.
+  p5: Il bimbo potrà portare al nido un orsacchiotto o un gioco a cui è particolarmente legato, esso ha la funzione di “oggetto transizionale” e crea una sorta di ponte tra nido e casa, aiutando a consolare il bambino nei momenti di stress.
 
 
 
 day:
   t1: 7.30 - 9.30 Accoglienza
-  p1: Accogliere significa andare incontro, ascoltare, tranquillizzare, contenere e  verbalizzare le emozioni.
-    Nel momento delicato dell'accoglienza, cerchiamo  di offrire alla diade madre-bambino comprensione e supporto, ovviamente in forme diverse. E' impossibile infatti accogliere un bambino senza accogliere i suoi genitori, la sua famiglia e la sua storia. I bambini vengono accolti all'ingresso dall'educatrice, in questo ambiente sono presenti le buchette per inserire gli oggetti personali del bambino e una scatolina in cui mettere a posto le scarpette e per indossare i calzini antiscivolo o le ciabattine per il Nido.
+  p1: Accogliere significa andare incontro, ascoltare, tranquillizzare, contenere e verbalizzare le emozioni.
+    Nel momento delicato dell'accoglienza, cerchiamo di offrire alla diade genitore-bambino comprensione e supporto, ovviamente in forme diverse. È impossibile infatti accogliere un bambino senza accogliere i suoi genitori, la sua famiglia e la sua storia. I bambini vengono accolti all'ingresso dall'educatrice. Qui sono presenti le buchette per gli oggetti personali di ogni bambino e una scatolina in cui riporre le scarpe, prima di indossare i calzini antiscivolo o le ciabattine del Nido.
   t2: 9.30 - 10.00 Merenda
   p2: Per il momento della merenda ci si sposta in salone, i bimbi più piccoli sono imboccati dalle educatrici mentre i più grandi mangiano da soli. Le merende consumate sono fornite dal Nido.
   t3: 10.00 - 11.00 Attività di gioco e Laboratori
   p3: |-
     Quotidianamente gli spazi del nido vengono appositamente predisposti per permettere a tutti i bambini di poter scegliere liberamente con cosa, dove, con chi e come giocare.
-    Gli spazi sono comunicanti ed in ogni stanza è sempre presente un'educatrice.
+    Gli spazi sono comunicanti e in ogni stanza è sempre presente un'educatrice.
 
     Sono momenti di gioco pensati e preparati dalle educatrici secondo alcuni criteri:
-  i1: "Varietà: durante l'anno vengono proposti materiali, giochi e proposte diversificate;"
+  i1: "Varietà: durante l'anno vengono proposti materiali, giochi e attività diversificati;"
   i2: "Congruenza all'età e progressione: i materiali e le attività offerte seguono una logica di crescente complessità, in relazione allo sviluppo dei bambini;"
   i3: "Regolarità: anche i momenti di attività sono resi riconoscibili al bambino perché proposti con costanza;"
   i4: "Interattività sociale: in relazione alle competenze proprie di ciascuna età, tutte le attività mirano a facilitare gli scambi comunicativi e gli scambi tra pari."
@@ -434,15 +434,15 @@ day:
   p4: Questo momento è dedicato alla cura del corpo. Ogni bimbo viene accompagnato in bagno singolarmente per favorire tutta quella varietà di atteggiamenti e attenzioni di cui necessita in questo delicato e piacevole momento.
   p4-2: Riteniamo infatti che il tono di voce, il modo di appoggiare il bimbo sul fasciatoio, i gesti e gli sguardi che ci si scambia durante il "cambio" siano determinanti per stabilire un clima di fiducia, complicità e affetto tra i due.
   t5: 11.30 - 12.00 Il Pranzo
-  p5: Il pranzo è un momento di comunione e socialità per i bambini, questo momento viene reso maggiormente divertente dalla figura del "cameriere", ogni giorno vengono scelti a rotazione due bimbi che porteranno le pietanze agli altri bambini che attendono seduti in tavola.
+  p5: Il pranzo è un momento di condivisione e socialità per i bambini, reso ancora più divertente dalla figura del "cameriere". Ogni giorno vengono scelti a rotazione due bimbi che portano le pietanze agli altri bambini, che attendono seduti a tavola.
   p5-2: Il ruolo del cameriere permette ai bimbi di partecipare attivamente al momento del pasto e contribuisce a creare un'atmosfera serena.
   t6: 12.30 - 14.30 Le Ninne
-  p6: I bambini che rimangono al nido a dormire vengono accompagnati dalle educatrici nella stanza delle ninne allestita.. Prima di andare a ninna si cantano delle canzoncine o si legge una favola per conciliare il momento del sonno, poi si va a dormire tutti insieme, ogni bambino ha sempre il proprio posto fisso e lo riconosce facilmente anche perché il lenzuolo viene portato da casa.
+  p6: I bambini che rimangono al nido a dormire vengono accompagnati dalle educatrici nella stanza delle ninne. Prima di andare a ninna si cantano delle canzoncine o si legge una favola per conciliare il momento del sonno, poi si va a dormire tutti insieme; ogni bambino ha sempre il proprio posto fisso e lo riconosce facilmente anche perché il lenzuolo viene portato da casa.
   t7: 15.30 - 16.00 Merenda pomeridiana
-  t8: 15.30-18.30 Attività pomeridiane
+  t8: 16.00 - 18.30 Attività pomeridiane
   p8: Attività di gioco libero, uscita in giardino, lettura e giochi cognitivi.
   t9: Ricongiungimento
-  p9: Gli orari di uscita sono 15.30, 16.30, 17.30, 18.30. Per i bimbi che non fanno le ninne al nido la prima uscita disponibile è alle 12,30.
+  p9: Gli orari di uscita sono 15.30, 16.30, 17.30, 18.30. Per i bimbi che non fanno le ninne al nido la prima uscita disponibile è alle 12.30.
 
 
 promotion:
@@ -461,6 +461,6 @@ promotion:
 messages:
   thank-you: "Grazie per averci contattato. Invieremo una copia del tuo messaggio all'indirizzo email che hai specificato."
   check-mail-1: "Controlla la tua casella di posta più tardi"
-  check-mail-2: ", ti risponderemo appena possibile."
-  check-mail-2-sub: ", di solito rispondiamo in poche ore. Potremmo contattarti via telefono se hai lasciato il tuo numero."
+  check-mail-2: ": ti risponderemo appena possibile."
+  check-mail-2-sub: ": di solito rispondiamo in poche ore. Potremmo anche telefonarti, se hai lasciato il tuo numero."
   see-you: "A presto!"
