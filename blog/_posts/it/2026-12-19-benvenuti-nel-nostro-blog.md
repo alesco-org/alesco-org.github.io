@@ -9,15 +9,15 @@ draft: false
 
 Care famiglie,
 
-benvenute nel nostro blog! I primi tre anni di vita sono un periodo straordinario: in poco tempo i bambini imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Ogni giorno porta una conquista nuova e, spesso, anche qualche domanda.
+benvenute nel nostro blog! Nei primi tre anni di vita i bambini cambiano più che in qualsiasi altro periodo: in poco tempo imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Ogni giorno porta una conquista nuova e, spesso, anche qualche domanda.
 
-Abbiamo creato questo spazio per accompagnarvi lungo il cammino e condividere con voi quello che sappiamo sulla crescita dei più piccoli.
+Abbiamo aperto questo blog per condividere con voi quello che sappiamo sulla crescita dei più piccoli.
 
 ## Perché un blog sulla crescita
 
-Nel nostro lavoro con i bambini e con le famiglie ci vengono rivolte spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Sono domande importanti, che meritano risposte chiare e rassicuranti.
+Nel nostro lavoro con i bambini e con le famiglie ci vengono rivolte spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Qui proviamo a rispondere.
 
-Qui troverete spunti basati sulla nostra esperienza di psicologhe, psicoterapeute ed educatrici, spiegati in modo semplice e pensati per la vita di tutti i giorni.
+Le risposte nascono dalla nostra esperienza di psicologhe, psicoterapeute ed educatrici, e sono pensate per la vita di tutti i giorni.
 
 ## Di cosa parleremo
 

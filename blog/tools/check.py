@@ -27,6 +27,7 @@ REQUIRED = ("title", "description", "author", "image", "draft")
 SHARED = ("draft", "author", "image")
 FILENAME = re.compile(r"^(\d{4})-(\d{2})-(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
 IMAGE_NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*\.(jpg|jpeg|png|webp)$")
+LONG_DASHES = ("\u2014", "\u2013")
 MARKDOWN_IMAGE = re.compile(r"!\[([^\]]*)\]\(\s*([^)\s]+)[^)]*\)")
 # Keeps pages fast on mobile; a 1600px wide JPEG at quality 80 is well below this.
 MAX_IMAGE_KB = 500
@@ -100,6 +101,11 @@ def check_article(lang, name, errors):
         errors.append(f"{where}: the article text is empty")
     if re.search(r"^# ", body, re.M):
         errors.append(f"{where}: do not use '# ' headings, the title is shown automatically; use '## ' for sections")
+    for key in ("title", "description", "image_alt"):
+        if isinstance(data.get(key), str) and any(d in data[key] for d in LONG_DASHES):
+            errors.append(f"{where}: field '{key}' has a long dash (— or –): use a comma, a full stop or brackets")
+    if any(d in body for d in LONG_DASHES):
+        errors.append(f"{where}: the text has a long dash (— or –): use a comma, a full stop or brackets; for ranges use '-'")
     if "{{" in body or "{%" in body:
         errors.append(f"{where}: the text cannot contain '{{{{' or '{{%'")
     for alt, src in MARKDOWN_IMAGE.findall(body):

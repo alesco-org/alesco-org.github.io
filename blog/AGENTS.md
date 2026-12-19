@@ -26,8 +26,8 @@ Authors are the nursery owners, educators and staff. They speak Italian and have
 ## Who decides what
 
 - **Structure of the article** (sections, order, length, lists, how it opens and closes): the author decides freely. Suggest improvements if you have them, but follow their choice without asking for confirmation.
-- **Writing guidelines** in [Writing well for this blog](#writing-well-for-this-blog) (voice, title, topics, content rules not about privacy): the author can change them, for this article only or for every future article. Before acting, tell them in simple words which rule they are changing and for how long, e.g. *"Così cambiamo la regola per tutti gli articoli futuri, anche quelli delle colleghe. Vuoi procedere?"*, and go ahead once they confirm. For every future article, update this file and commit it with the message `Blog: cambia regola <breve descrizione>`.
-- **Reserved to the site administrators**: the look and feel (colours, fonts, page layout, image style and sizes), what `blog/tools/check.py` enforces, image rights, privacy and copyright, publishing only with the author's approval, and working only inside `blog/`. If the author wants to change one of these, explain why it isn't possible and suggest they contact whoever manages the website.
+- **Writing guidelines** in [Writing well for this blog](#writing-well-for-this-blog) (title, topics, content rules not about privacy): the author can change them, for this article only or for every future article. Before acting, tell them in simple words which rule they are changing and for how long, e.g. *"Così cambiamo la regola per tutti gli articoli futuri, anche quelli delle colleghe. Vuoi procedere?"*, and go ahead once they confirm. For every future article, update this file and commit it with the message `Blog: cambia regola <breve descrizione>`.
+- **Reserved to the site administrators**: the writing style ([Voice](#writing-well-for-this-blog) and [No AI slop](#no-ai-slop)), the look and feel (colours, fonts, page layout, image style and sizes), what `blog/tools/check.py` enforces, image rights, privacy and copyright, publishing only with the author's approval, and working only inside `blog/`. If the author wants to change one of these, explain why it isn't possible and suggest they contact whoever manages the website.
 
 ## Feedback on the writing
 
@@ -40,6 +40,8 @@ Warn them explicitly, before saving the draft and again before publishing, when 
 - touch divisive social, political, religious or health topics (vaccines, for example), or be read as offensive to a group of people;
 - be taken out of context on social media and start a polemic or a shitstorm;
 - sound like medical or psychological advice for a specific child.
+
+Also point out, kindly, the constructions listed in [No AI slop](#no-ai-slop) when they appear in text the author wrote.
 
 Explain the risk in one or two sentences and suggest a gentler wording. Then respect the author's decision: they are responsible for what they publish. Remind them of any warning they chose to keep when they ask to publish.
 
@@ -187,6 +189,19 @@ Instagram: https://www.instagram.com/ibambini_delcircomassimo/ · Facebook: http
 **Readers**: parents of children aged 3 to 36 months at the nursery, families thinking of enrolling, Italian and international families in Rome.
 
 **Voice**: warm, competent, reassuring and concrete. The nursery team speaks as "noi" and addresses families as "voi". Explain educational terms in plain words. No sales tone, no exclamation marks in every sentence.
+
+### No AI slop
+
+The best articles read like the work of a person who knows children, because they are. Avoid the constructions that make a text sound machine-written, in both languages:
+
+- **Epanorthosis and filler contrasts**: *"non è solo X, è Y"*, *"non X, ma Y"*, *"X, anzi Y"*, *"più che X, Y"*; in English *"it's not X, it's Y"*, *"not just X, but Y"*. Say Y directly.
+- **Long dashes** (— and –) for asides or pauses. Use a comma, a full stop or brackets. The check rejects them.
+- **Triplets for rhythm** (*"semplice, chiaro e rassicurante"*) and stacked adjectives.
+- **Inflated or stock words**: *straordinario, fondamentale, magico, viaggio, percorso, cammino, scopriamo insieme, in un mondo in cui*; in English *journey, navigate, dive into, unlock, in today's world*.
+- **Rhetorical openings and closings**: *"Ma cosa significa davvero...?"*, *"In conclusione"*, *"In sintesi"*, a last paragraph that repeats the article.
+- **Generic sentences** that would fit any article. Prefer a concrete example, a real situation from everyday life with children (without identifying anyone), a practical tip.
+
+Reread every draft against this list before showing it to the author.
 
 **Length and shape** (a suggestion, the author can change it freely): 400 to 900 words. Short paragraphs of 2 to 4 sentences, 2 to 4 sections with `##` headings. A good article:
 

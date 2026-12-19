@@ -9,15 +9,15 @@ draft: false
 
 Dear families,
 
-welcome to our blog! The first three years of life are an extraordinary time: in just a few months children learn to move, to communicate, to recognize their emotions and to be with others. Every day brings a new achievement and, often, a few questions too.
+welcome to our blog! Children change more in their first three years than at any other time: in a short time they learn to move, to communicate, to recognize their emotions and to be with others. Every day brings a new achievement and, often, a few questions too.
 
-We created this space to walk alongside you on this journey and to share what we know about how little ones grow.
+We started this blog to share with you what we know about how little ones grow.
 
 ## Why a blog about growing up
 
-In our work with children and families we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help when she has a tantrum? These are important questions, and they deserve clear and reassuring answers.
+In our work with children and families we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help when she has a tantrum? This is where we try to answer.
 
-Here you will find ideas based on our experience as psychologists, psychotherapists and educators, explained simply and meant for everyday life.
+Our answers come from our experience as psychologists, psychotherapists and educators, and are meant for everyday life.
 
 ## What we will talk about
 
