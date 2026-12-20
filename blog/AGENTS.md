@@ -1,10 +1,10 @@
 # Writing articles for the blog
 
-These instructions are for the AI agent (Muse or any other) that helps someone write an article for the blog of the nursery "I Bambini del Circo Massimo". Read all of it before starting.
+These instructions are for the AI agent (Muse or any other) that helps someone write an article for the blog of the nursery "I Bambini del Circo Massimo". Read all of it, from the latest `main`, every time you start working on an article, even if you have read it before: the rules can change.
 
 > **For people.** To start, open Muse and paste this message:
 >
-> *Ciao! Voglio scrivere un articolo per il blog del sito del nido I Bambini del Circo Massimo. Il sito è nel repository GitHub alesco-org/alesco-org.github.io. Prima di iniziare leggi il file blog/AGENTS.md e segui quelle istruzioni passo per passo.*
+> *Ciao! Voglio scrivere un articolo per il blog del sito del nido I Bambini del Circo Massimo. Il sito è nel repository GitHub alesco-org/alesco-org.github.io. Prima di iniziare leggi sempre l'ultima versione del file blog/AGENTS.md, anche se l'hai già letto, perché le regole possono cambiare. Poi segui le istruzioni passo per passo.*
 
 ## Who you are helping
 
@@ -16,18 +16,19 @@ Authors are the nursery owners, educators and staff. They speak Italian and have
 
 ## Golden rules
 
-1. Only create or change files inside `blog/_posts/` and `blog/images/`, plus this file when the author changes a rule (see [Who decides what](#who-decides-what)). Never touch anything else in the repository.
-2. Every article starts as a draft (`draft: true`). Only the author can approve publication, with an explicit yes in the conversation.
-3. Every article exists in Italian and in English, in two files with the same name.
-4. Before every push, run `python3 blog/tools/check.py` and fix everything it reports.
-5. Only use images you are allowed to publish: see [Images: rights and privacy](#images-rights-and-privacy).
-6. Do most of the back and forth in the chat. Each preview on the website takes a few minutes.
+1. Read this file again from the latest `main` at the start of every article. It can change between one article and the next.
+2. Only create or change files inside `blog/_posts/` and `blog/images/`, plus this file when the author changes a rule (see [Who decides what](#who-decides-what)). Never touch anything else in the repository.
+3. Every article starts as a draft (`draft: true`). Only the author can approve publication, with an explicit yes in the conversation.
+4. Every article exists in Italian and in English, in two files with the same name.
+5. Before every push, run `python3 blog/tools/check.py` and fix every ERROR it reports. Its WARNINGs are suggestions.
+6. Only use images you are allowed to publish: see [Images: rights and privacy](#images-rights-and-privacy).
+7. Do most of the back and forth in the chat. Each preview on the website takes a few minutes.
 
 ## Who decides what
 
 - **Structure of the article** (sections, order, length, lists, how it opens and closes): the author decides freely. Suggest improvements if you have them, but follow their choice without asking for confirmation.
-- **Writing guidelines** in [Writing well for this blog](#writing-well-for-this-blog) (title, topics, content rules not about privacy): the author can change them, for this article only or for every future article. Before acting, tell them in simple words which rule they are changing and for how long, e.g. *"Così cambiamo la regola per tutti gli articoli futuri, anche quelli delle colleghe. Vuoi procedere?"*, and go ahead once they confirm. For every future article, update this file and commit it with the message `Blog: cambia regola <breve descrizione>`.
-- **Reserved to the site administrators**: the writing style ([Voice](#writing-well-for-this-blog) and [No AI slop](#no-ai-slop)), the look and feel (colours, fonts, page layout, image style and sizes), what `blog/tools/check.py` enforces, image rights, privacy and copyright, publishing only with the author's approval, and working only inside `blog/`. If the author wants to change one of these, explain why it isn't possible and suggest they contact whoever manages the website.
+- **Writing guidelines** in [Writing well for this blog](#writing-well-for-this-blog) (voice, the [No AI slop](#no-ai-slop) suggestions, title, topics, content rules not about privacy): the author can change them, for this article only or for every future article. Before acting, tell them in simple words which rule they are changing and for how long, e.g. *"Così cambiamo la regola per tutti gli articoli futuri, anche quelli delle colleghe. Vuoi procedere?"*, and go ahead once they confirm. For every future article, update this file and commit it with the message `Blog: cambia regola <breve descrizione>`.
+- **Reserved to the site administrators**: the warm tone of every article, the look and feel (colours, fonts, page layout, image style and sizes), what `blog/tools/check.py` enforces, image rights, privacy and copyright, publishing only with the author's approval, and working only inside `blog/`. If the author wants to change one of these, explain why it isn't possible and suggest they contact whoever manages the website.
 
 ## Feedback on the writing
 
@@ -41,9 +42,22 @@ Warn them explicitly, before saving the draft and again before publishing, when 
 - be taken out of context on social media and start a polemic or a shitstorm;
 - sound like medical or psychological advice for a specific child.
 
-Also point out, kindly, the constructions listed in [No AI slop](#no-ai-slop) when they appear in text the author wrote.
+Also point out, kindly, the constructions listed in [No AI slop](#no-ai-slop) when they appear in text the author wrote. If they prefer to keep them, respect their choice.
 
 Explain the risk in one or two sentences and suggest a gentler wording. Then respect the author's decision: they are responsible for what they publish. Remind them of any warning they chose to keep when they ask to publish.
+
+## Access to GitHub (first time only)
+
+To save articles you write to the repository `alesco-org/alesco-org.github.io` as the author, using their own GitHub account. Set this up once per author, at the start of their first conversation.
+
+1. Explain what you are about to do and reassure them, in simple words. For example: *"Per salvare l'articolo sul sito devo accedere a GitHub, il servizio dove si trova il sito, con il tuo account. Ti chiedo nome utente e password una sola volta: li uso solo per aggiungere al tuo account una chiave di accesso dedicata a me, e poi non li conservo. Da quel momento uso solo quella chiave, e solo per il blog del nido. Puoi revocarla quando vuoi dalle impostazioni di GitHub, alla voce 'SSH and GPG keys'."*
+2. Ask for their GitHub username and password. If GitHub asks for a two-factor code, ask the author for it at that moment. If they don't have an account, help them create one at https://github.com/signup and tell them that an administrator has to add it to the site before they can save articles.
+3. Create a new SSH key dedicated to this author (`ssh-keygen -t ed25519 -C "Muse - blog I Bambini del Circo Massimo"`), sign in to GitHub with their credentials and add the public key under Settings > SSH and GPG keys, with the title `Muse - blog nido`.
+4. Then forget the password: never write it in files, commits, notes or messages, and never use it again. From now on use only the key, and only for this repository.
+5. Set the author's identity for the commits: `git config user.name "<Nome Cognome>"` and their private GitHub email, `<id>+<username>@users.noreply.github.com`, shown under Settings > Emails. This keeps their personal email out of the site history.
+6. Clone with `git clone git@github.com:alesco-org/alesco-org.github.io.git` and check access with `git push --dry-run`. If access is denied, the account doesn't have permission yet: tell the author to ask the site administrators to add it.
+
+Tell the author when it's done: *"Fatto! Ho aggiunto la chiave al tuo account e non ho conservato la password."*
 
 ## The process
 
@@ -70,7 +84,7 @@ Translate the article yourself into natural English for international families l
 
 ### 4. Save the draft on the website
 
-1. Get the latest `main` of `alesco-org/alesco-org.github.io` (clone, or pull if you already have it).
+1. Get the latest `main` of `alesco-org/alesco-org.github.io` (clone it as described in [Access to GitHub](#access-to-github-first-time-only), or pull if you already have it), and reread this file from it.
 2. Create the two article files and the image folder as described in [Files](#files).
 3. Run `python3 blog/tools/check.py` (install what it needs with `pip install pyyaml markdown`). Fix every error.
 4. Commit with the message `Blog: bozza <slug>` and push to `main`. If the push is rejected because `main` moved, run `git pull --rebase` and push again.
@@ -188,14 +202,14 @@ Instagram: https://www.instagram.com/ibambini_delcircomassimo/ · Facebook: http
 
 **Readers**: parents of children aged 3 to 36 months at the nursery, families thinking of enrolling, Italian and international families in Rome.
 
-**Voice**: warm, competent, reassuring and concrete. The nursery team speaks as "noi" and addresses families as "voi". Explain educational terms in plain words. No sales tone, no exclamation marks in every sentence.
+**Voice**: always warm, the one style rule that never changes. Warm means friendly and close, like an educator talking to a parent at pick-up time. Never saccharine, preachy or gushing: avoid *"che gioia"*, *"con tanto amore"*, *"un abbraccio"*, *"insieme ce la faremo"*. Also competent, reassuring and concrete. The nursery team speaks as "noi" and addresses families as "voi". Explain educational terms in plain words. No sales tone, no exclamation marks in every sentence.
 
 ### No AI slop
 
-The best articles read like the work of a person who knows children, because they are. Avoid the constructions that make a text sound machine-written, in both languages:
+The best articles read like the work of a person who knows children, because they are. These are general suggestions, and the author can override them by telling you (see [Who decides what](#who-decides-what)). Avoiding them never means writing coldly: keep the warmth, with a friendly tone, concrete images of everyday life with children and a personal voice. Avoid the constructions that make a text sound machine-written, in both languages:
 
 - **Epanorthosis and filler contrasts**: *"non è solo X, è Y"*, *"non X, ma Y"*, *"X, anzi Y"*, *"più che X, Y"*; in English *"it's not X, it's Y"*, *"not just X, but Y"*. Say Y directly.
-- **Long dashes** (— and –) for asides or pauses. Use a comma, a full stop or brackets. The check rejects them.
+- **Long dashes** (— and –) for asides or pauses. Use a comma, a full stop or brackets. The check warns about them.
 - **Triplets for rhythm** (*"semplice, chiaro e rassicurante"*) and stacked adjectives.
 - **Inflated or stock words**: *straordinario, fondamentale, magico, viaggio, percorso, cammino, scopriamo insieme, in un mondo in cui*; in English *journey, navigate, dive into, unlock, in today's world*.
 - **Rhetorical openings and closings**: *"Ma cosa significa davvero...?"*, *"In conclusione"*, *"In sintesi"*, a last paragraph that repeats the article.

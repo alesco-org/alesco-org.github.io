@@ -9,15 +9,15 @@ draft: false
 
 Dear families,
 
-welcome to our blog! Children change more in their first three years than at any other time: in a short time they learn to move, to communicate, to recognize their emotions and to be with others. Every day brings a new achievement and, often, a few questions too.
+welcome to our blog! Children change a great deal in their first three years: they learn to move, to communicate, to recognize their emotions and to be with others. For them, every day brings a small achievement. For you as parents, it often brings a few questions too.
 
-We started this blog to share with you what we know about how little ones grow.
+With this blog we want to share what we have learned in many years of working with children and their families.
 
 ## Why a blog about growing up
 
-In our work with children and families we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help when she has a tantrum? This is where we try to answer.
+In our work we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help when she has a tantrum? Here we will try to answer them, one topic at a time.
 
-Our answers come from our experience as psychologists, psychotherapists and educators, and are meant for everyday life.
+Our answers come from our experience as psychologists, psychotherapists and educators, and are meant for everyday life, skipped naps and refused meals included.
 
 ## What we will talk about
 
@@ -31,18 +31,18 @@ Our answers come from our experience as psychologists, psychotherapists and educ
 
 ## Who writes
 
-Our articles are written by the directors and our [educational team](/en/educational-group/). Every article is signed by its author, so you will always know who to ask if you want to find out more.
+The articles are written by us, the directors, and by the educators of our [educational team](/en/educational-group/), the same people who work with the children at the daycare every day. Every article is signed by its author, so you will know who to ask if you want to find out more.
 
 ## An important note
 
-Our articles offer general information and do not replace the advice of your pediatrician or a specialist. If something worries you, always talk to them.
+Our articles offer general information and do not replace the advice of your pediatrician or a specialist. If something worries you, talk to them.
 
 ## In Italian and English
 
-Every article is available in Italian and in English, so that every family can read it.
+Just like at the daycare, we use two languages here too: every article is available in Italian and in English.
 
 ## Your questions
 
-Is there a topic close to your heart, or a question you would like answered? Write to us: your questions will inspire our next articles.
+Is there a topic you are interested in, or a question you would like answered? Write to us: your questions will inspire our next articles.
 
 See you soon!

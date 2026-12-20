@@ -9,15 +9,15 @@ draft: false
 
 Care famiglie,
 
-benvenute nel nostro blog! Nei primi tre anni di vita i bambini cambiano più che in qualsiasi altro periodo: in poco tempo imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Ogni giorno porta una conquista nuova e, spesso, anche qualche domanda.
+benvenute nel nostro blog! Nei primi tre anni di vita i bambini cambiano tantissimo: imparano a muoversi, a comunicare, a riconoscere le proprie emozioni e a stare con gli altri. Per loro ogni giorno porta una piccola conquista, per voi genitori spesso anche qualche domanda.
 
-Abbiamo aperto questo blog per condividere con voi quello che sappiamo sulla crescita dei più piccoli.
+Con questo blog vogliamo condividere quello che abbiamo imparato in tanti anni di lavoro con i bambini e con le loro famiglie.
 
 ## Perché un blog sulla crescita
 
-Nel nostro lavoro con i bambini e con le famiglie ci vengono rivolte spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Qui proviamo a rispondere.
+Nel nostro lavoro ascoltiamo spesso le stesse domande. È normale che non dorma ancora tutta la notte? Quando inizierà a parlare? Come posso aiutarlo quando fa i capricci? Qui proveremo a rispondere, un tema alla volta.
 
-Le risposte nascono dalla nostra esperienza di psicologhe, psicoterapeute ed educatrici, e sono pensate per la vita di tutti i giorni.
+Le nostre risposte nascono dall'esperienza di psicologhe, psicoterapeute ed educatrici, e sono pensate per la vita di tutti i giorni, fatta anche di nanne saltate e pappe rifiutate.
 
 ## Di cosa parleremo
 
@@ -31,18 +31,18 @@ Le risposte nascono dalla nostra esperienza di psicologhe, psicoterapeute ed edu
 
 ## Chi scrive
 
-A scrivere saranno le titolari e il nostro [gruppo educativo](/gruppo-educativo/). Ogni articolo è firmato da chi lo ha scritto, così saprete sempre a chi rivolgervi se volete approfondire.
+A scrivere saremo noi titolari e le educatrici del nostro [gruppo educativo](/gruppo-educativo/), le stesse persone che ogni giorno lavorano con i bambini al nido. Ogni articolo porta la firma di chi l'ha scritto, così saprete a chi rivolgervi se volete approfondire.
 
 ## Una precisazione importante
 
-Gli articoli offrono informazioni generali e non sostituiscono il parere del pediatra o di uno specialista. Se qualcosa vi preoccupa, parlatene sempre con loro.
+Gli articoli offrono informazioni generali e non sostituiscono il parere del pediatra o di uno specialista. Se qualcosa vi preoccupa, parlatene con loro.
 
 ## In italiano e in inglese
 
-Ogni articolo è disponibile in italiano e in inglese, così che tutte le famiglie possano leggerlo.
+Come al nido, anche qui usiamo due lingue: ogni articolo è disponibile in italiano e in inglese.
 
 ## Le vostre domande
 
-C'è un tema che vi sta a cuore o una domanda a cui vorreste una risposta? Scriveteci: le vostre domande saranno lo spunto per i prossimi articoli.
+C'è un tema che vi interessa o una domanda a cui vorreste una risposta? Scriveteci: le vostre domande saranno lo spunto per i prossimi articoli.
 
 A presto!

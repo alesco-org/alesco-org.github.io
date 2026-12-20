@@ -55,7 +55,7 @@ def check_image(src, folder, errors, where):
         errors.append(f"{where}: image '{src}' does not exist")
 
 
-def check_article(lang, name, errors):
+def check_article(lang, name, errors, warnings):
     where = f"blog/_posts/{lang}/{name}"
     match = FILENAME.match(name)
     if not match:
@@ -103,9 +103,9 @@ def check_article(lang, name, errors):
         errors.append(f"{where}: do not use '# ' headings, the title is shown automatically; use '## ' for sections")
     for key in ("title", "description", "image_alt"):
         if isinstance(data.get(key), str) and any(d in data[key] for d in LONG_DASHES):
-            errors.append(f"{where}: field '{key}' has a long dash (— or –): use a comma, a full stop or brackets")
+            warnings.append(f"{where}: field '{key}' has a long dash (— or –): a comma, a full stop or brackets usually read better")
     if any(d in body for d in LONG_DASHES):
-        errors.append(f"{where}: the text has a long dash (— or –): use a comma, a full stop or brackets; for ranges use '-'")
+        warnings.append(f"{where}: the text has a long dash (— or –): a comma, a full stop or brackets usually read better")
     if "{{" in body or "{%" in body:
         errors.append(f"{where}: the text cannot contain '{{{{' or '{{%'")
     for alt, src in MARKDOWN_IMAGE.findall(body):
@@ -153,7 +153,7 @@ def check_all():
         for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
             if name.startswith("."):
                 continue
-            data = check_article(lang, name, errors)
+            data = check_article(lang, name, errors, warnings)
             articles.setdefault(name, {})[lang] = data
 
     for name, versions in sorted(articles.items()):
