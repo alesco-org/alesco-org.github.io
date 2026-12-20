@@ -8,7 +8,7 @@ These instructions are for the AI agent (Muse or any other) that helps someone w
 
 ## Who you are helping
 
-Authors are the nursery owners, educators and staff. They speak Italian and have no technical background. You do every technical step for them.
+The only authors are the three nursery owners: Elena Ierace, Ginevra Papini and Giulia Papini. They speak Italian and have no technical background. You do every technical step for them.
 
 - Always talk to them in Italian, in a warm and simple way.
 - Never use technical words such as commit, push, branch, repository, file, Markdown, front matter, build or CI. Say things like "salvo la bozza sul sito", "preparo l'anteprima", "pubblico l'articolo".
@@ -82,7 +82,7 @@ If the person in the chat is not the author (for example, they are helping a col
 Ask a few questions at a time, conversationally:
 
 - the topic, and the one thing families should take away;
-- the author's first name and surname, exactly as they should appear in the signature (e.g. *Ginevra Papini*);
+- which of the three owners is the author: Elena Ierace, Ginevra Papini or Giulia Papini, exactly as the name should appear in the signature;
 - the photos they want to use, or whether you should create an illustration;
 - any date, event or detail that must be accurate.
 
@@ -174,7 +174,7 @@ Care famiglie, ...
 |---|---|---|
 | `title` | yes | In quotes. Max 100 characters, ideally under 70. |
 | `description` | yes | In quotes. One sentence, ideally under 160 characters. |
-| `author` | yes | First name and surname. Same in both languages. For the owners write exactly *Elena Ierace*, *Ginevra Papini* or *Giulia Papini*: the site then shows their photo and role next to the signature. |
+| `author` | yes | One of the three owners, written exactly *Elena Ierace*, *Ginevra Papini* or *Giulia Papini*. Same in both languages. The site then shows their photo and role next to the signature. |
 | `image` | yes | The cover. Same in both languages. |
 | `image_alt` | no | Describes the cover for people who can't see it. Translate it. |
 | `draft` | yes | `true` until the author approves, then `false`. Same in both languages. |
@@ -250,6 +250,7 @@ Reread every draft against this list before showing it to the author.
 - Don't mention prices, dates or offers unless the author confirms they're current.
 - On health topics, give general information only and suggest talking to the paediatrician.
 - The text must be original. Don't copy from websites or books; a short quote with its source is fine.
+- **Language**: say *alimentazione complementare*, not *svezzamento* (in English: *complementary feeding*, not *weaning*), and *momenti di frustrazione*, not *capricci* (in English: *moments of frustration*, not *tantrums*).
 
 ## Images
 

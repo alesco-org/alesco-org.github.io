@@ -15,23 +15,23 @@ With this blog we want to share what we have learned in many years of working wi
 
 ## Why a blog about growing up
 
-In our work we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help when she has a tantrum? Here we will try to answer them, one topic at a time.
+In our work we often hear the same questions. Is it normal that she still doesn't sleep through the night? When will he start talking? How can I help in moments of frustration? Here we will try to answer them, one topic at a time.
 
 Our answers come from our experience as psychologists, psychotherapists and educators, and are meant for everyday life, skipped naps and refused meals included.
 
 ## What we will talk about
 
 - **Developmental milestones**: what to expect month by month, remembering that every child has their own pace.
-- **Emotions and relationships**: attachment, moments of separation, frustration and tantrums.
+- **Emotions and relationships**: attachment, moments of separation and moments of frustration.
 - **Sleep**: bedtime routines, night waking and a few tips to help everyone sleep better, children and parents alike.
 - **Language and bilingualism**: how first words come about and how little ones learn two languages at once.
 - **Play and independence**: why children learn through play, and how to support their first achievements.
-- **Nutrition**: weaning, the relationship with food and mealtimes as a time for discovery.
+- **Nutrition**: complementary feeding, the relationship with food and mealtimes as a time for discovery.
 - **Being a parent**: changes in the family, everyday doubts and the importance of looking after yourself too.
 
 ## Who writes
 
-The articles are written by us, the directors, and by the educators of our [educational team](/en/educational-group/), the same people who work with the children at the daycare every day. Every article is signed by its author, so you will know who to ask if you want to find out more.
+The articles are written by us, the owners: Elena Ierace, Ginevra Papini and Giulia Papini. Every article is signed by its author, so you will know who to ask if you want to find out more.
 
 ## An important note
 
