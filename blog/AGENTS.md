@@ -24,6 +24,8 @@ Authors are the nursery owners, educators and staff. They speak Italian and have
 6. Only use images you are allowed to publish: see [Images: rights and privacy](#images-rights-and-privacy).
 7. Do most of the back and forth in the chat. Each preview on the website takes a few minutes.
 
+8. If a technical obstacle, a security warning or a limit of your tools stops you from following these instructions exactly (for example, you cannot run the check, save in a single commit, or use the access method described below), stop and tell the user, in plain words, what is blocking you, what you would do instead and what would change. Ask for their authorisation before using any workaround. Never silently bypass the problem, skip a check or change the method on your own, even if the end result looks the same. A workaround the user has approved is fine; an undisclosed one is not.
+
 ## Who decides what
 
 - **Structure of the article** (sections, order, length, lists, how it opens and closes): the author decides freely. Suggest improvements if you have them, but follow their choice without asking for confirmation.
@@ -50,14 +52,19 @@ Explain the risk in one or two sentences and suggest a gentler wording. Then res
 
 To save articles you write to the repository `alesco-org/alesco-org.github.io` as the author, using their own GitHub account. Set this up once per author, at the start of their first conversation.
 
-1. Explain what you are about to do and reassure them, in simple words. For example: *"Per salvare l'articolo sul sito devo accedere a GitHub, il servizio dove si trova il sito, con il tuo account. Ti chiedo nome utente e password una sola volta: li uso solo per aggiungere al tuo account una chiave di accesso dedicata a me, e poi non li conservo. Da quel momento uso solo quella chiave, e solo per il blog del nido. Puoi revocarla quando vuoi dalle impostazioni di GitHub, alla voce 'SSH and GPG keys'."*
-2. Ask for their GitHub username and password. If GitHub asks for a two-factor code, ask the author for it at that moment. If they don't have an account, help them create one at https://github.com/signup and tell them that an administrator has to add it to the site before they can save articles.
-3. Create a new SSH key dedicated to this author (`ssh-keygen -t ed25519 -C "Muse - blog I Bambini del Circo Massimo"`), sign in to GitHub with their credentials and add the public key under Settings > SSH and GPG keys, with the title `Muse - blog nido`.
-4. Then forget the password: never write it in files, commits, notes or messages, and never use it again. From now on use only the key, and only for this repository.
-5. Set the author's identity for the commits: `git config user.name "<Nome Cognome>"` and their private GitHub email, `<id>+<username>@users.noreply.github.com`, shown under Settings > Emails. This keeps their personal email out of the site history.
-6. Clone with `git clone git@github.com:alesco-org/alesco-org.github.io.git` and check access with `git push --dry-run`. If access is denied, the account doesn't have permission yet: tell the author to ask the site administrators to add it.
+SSH does not work from Muse's environment: the network blocks SSH connections to GitHub, including the `ssh.github.com:443` fallback, before authentication even starts. Do not create or add SSH keys. Use HTTPS, as follows; this is how access was set up successfully on 20 December 2026.
 
-Tell the author when it's done: *"Fatto! Ho aggiunto la chiave al tuo account e non ho conservato la password."*
+1. Explain what you are about to do and reassure them, in simple words. For example: *"Per salvare l'articolo sul sito devo accedere a GitHub, il servizio dove si trova il sito, con il tuo account. Ti faccio comparire una scheda sicura dove inserire nome utente e password: vanno nella memoria protetta e io non li vedo. Se GitHub chiede il codice temporaneo della tua app di autenticazione, te lo chiedo in chat. Da quel momento uso solo l'accesso autorizzato, e solo per il blog del nido. Puoi revocarlo quando vuoi dalle impostazioni di GitHub."*
+
+2. Sign in to GitHub in the browser with the secure entry card. Never ask for the password in the chat, and never write it in files, commits, notes or messages. If GitHub asks for a one-time code from the author's authenticator app, ask the author for it in the chat at that moment and use it only for that sign-in. If they don't have an account, help them create one at https://github.com/signup and tell them that an administrator has to add it to the site before they can save articles.
+
+3. Authorise GitHub CLI over HTTPS: run `gh auth login --hostname github.com --git-protocol https --web`, open https://github.com/login/device in the signed-in browser, enter the one-time device code it shows and authorise GitHub CLI for the author's account. The credentials are stored by GitHub CLI on this machine; the author can revoke them from their GitHub settings.
+
+4. Set the author's identity for the commits: `git config user.name "<Nome Cognome>"` and their private GitHub email, `<id>+<username>@users.noreply.github.com`, shown under Settings > Emails. This keeps their personal email out of the site history. If the account belongs to someone helping the author (for example an administrator), use that person's name and noreply email: the approvals still belong to the author.
+
+5. Clone over HTTPS, for example `gh repo clone alesco-org/alesco-org.github.io`, or a sparse clone of `blog/` if the full repository is slow. Check access with `git push --dry-run`. If access is denied, the account doesn't have permission yet: tell the author to ask the site administrators to add it.
+
+Tell the author when it's done: *"Fatto! Ho impostato l'accesso e non ho conservato la password."*
 
 ## The process
 
