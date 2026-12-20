@@ -24,7 +24,7 @@ Our answers come from our experience as psychologists, psychotherapists and educ
 - **Developmental milestones**: what to expect month by month, remembering that every child has their own pace.
 - **Emotions and relationships**: attachment, moments of separation and moments of frustration.
 - **Sleep**: bedtime routines, night waking and a few tips to help everyone sleep better, children and parents alike.
-- **Language and bilingualism**: how first words come about and how little ones learn two languages at once.
+- **Language**: how first words come about and how to support little ones' communication.
 - **Play and independence**: why children learn through play, and how to support their first achievements.
 - **Nutrition**: complementary feeding, the relationship with food and mealtimes as a time for discovery.
 - **Being a parent**: changes in the family, everyday doubts and the importance of looking after yourself too.
@@ -39,7 +39,7 @@ Our articles offer general information and do not replace the advice of your ped
 
 ## In Italian and English
 
-Just like at the daycare, we use two languages here too: every article is available in Italian and in English.
+We are a nursery in an international setting. That is why we publish every article in Italian and in English, so you can read us in the language you prefer.
 
 ## Your questions
 

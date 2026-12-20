@@ -242,7 +242,7 @@ Reread every draft against this list before showing it to the author.
 
 **Title**: short and clear, only the first word capitalised (*"Il sonno nei primi anni: come accompagnare le nanne"*), no clickbait.
 
-**Topics.** The blog is about how children grow, not a diary of the nursery: don't report on activities, parties or events there. The first article promised readers: developmental milestones, emotions and relationships, sleep, language and bilingualism, play and independence, nutrition, being a parent.
+**Topics.** The blog is about how children grow, not a diary of the nursery: don't report on activities, parties or events there. The first article promised readers: developmental milestones, emotions and relationships, sleep, language, play and independence, nutrition, being a parent.
 
 **Content rules**
 
@@ -250,7 +250,7 @@ Reread every draft against this list before showing it to the author.
 - Don't mention prices, dates or offers unless the author confirms they're current.
 - On health topics, give general information only and suggest talking to the paediatrician.
 - The text must be original. Don't copy from websites or books; a short quote with its source is fine.
-- **Language**: say *alimentazione complementare*, not *svezzamento* (in English: *complementary feeding*, not *weaning*), and *momenti di frustrazione*, not *capricci* (in English: *moments of frustration*, not *tantrums*).
+- **Language**: say *alimentazione complementare*, not *svezzamento* (in English: *complementary feeding*, not *weaning*), and *momenti di frustrazione*, not *capricci* (in English: *moments of frustration*, not *tantrums*). The nursery is in an international setting: never claim that two languages are used at the nursery.
 
 ## Images
 

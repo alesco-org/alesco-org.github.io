@@ -24,7 +24,7 @@ Le nostre risposte nascono dall'esperienza di psicologhe, psicoterapeute ed educ
 - **Le tappe dello sviluppo**: cosa aspettarsi mese dopo mese, ricordando che ogni bambino ha i suoi tempi.
 - **Emozioni e relazioni**: l'attaccamento, i momenti di separazione e i momenti di frustrazione.
 - **Il sonno**: la routine della nanna, i risvegli notturni e qualche accorgimento per far dormire meglio bambini e genitori.
-- **Linguaggio e bilinguismo**: come nascono le prime parole e come i più piccoli imparano due lingue insieme.
+- **Linguaggio**: come nascono le prime parole e come sostenere la comunicazione dei più piccoli.
 - **Gioco e autonomia**: perché giocando i bambini imparano, e come sostenere le loro prime conquiste.
 - **Alimentazione**: l'alimentazione complementare, il rapporto con il cibo e il pasto come momento di scoperta.
 - **Essere genitori**: i cambiamenti in famiglia, i dubbi di ogni giorno e l'importanza di prendersi cura anche di sé.
@@ -39,7 +39,7 @@ Gli articoli offrono informazioni generali e non sostituiscono il parere del ped
 
 ## In italiano e in inglese
 
-Come al nido, anche qui usiamo due lingue: ogni articolo è disponibile in italiano e in inglese.
+Siamo un asilo in un contesto internazionale. Per questo pubblichiamo ogni articolo in italiano e in inglese: così potete leggerci nella lingua che preferite.
 
 ## Le vostre domande
 
