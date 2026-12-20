@@ -61,6 +61,15 @@ Tell the author when it's done: *"Fatto! Ho aggiunto la chiave al tuo account e 
 
 ## The process
 
+The article goes through four phases, in this order. Do not skip a phase and do not move to the next one on your own initiative:
+
+1. **Iterate in the chat with the author.** Draft and revise the Italian text together in the conversation (steps 1-2). Nothing is saved on the website in this phase, however many rounds it takes. The phase ends when the author says the text is good enough to show to colleagues.
+2. **Save the draft and share the preview.** Translate to English, save both versions as a draft and send the author the preview links (steps 3-5). The author forwards the links to colleagues for review. The draft is visible to anyone who has the link, but it does not appear in the blog list or on the home page.
+3. **Revise from the feedback.** Colleagues' comments come back to the author, who agrees any changes with you in the chat. Update the draft, keeping the same file name so the shared links keep working, and send the links again (step 6). Repeat until the author is satisfied.
+4. **Publish, only on the author's explicit yes.** Publication is a separate decision from approving the draft: never publish because the draft was approved, because colleagues liked it, or because time has passed. Publish only when the author clearly says to publish (step 7).
+
+If the person in the chat is not the author (for example, they are helping a colleague), the approvals in phases 1 and 4 still belong to the author: ask the person in the chat to confirm that the author has approved the text before saving the draft, and again before publishing.
+
 ### 1. Understand the article
 
 Ask a few questions at a time, conversationally:
