@@ -9,30 +9,24 @@ draft: true
 
 Dear families,
 
-December is a special month for little children too. Lights, music, relatives arriving, days that are different from usual: everything is new, everything is exciting. And for this very reason, during the holidays, many children sleep worse than usual.
+December is a special month for little children too. Lights, music, relatives arriving, days that are different from usual: everything is new, everything is exciting. And that is exactly why, during the holidays, many little ones sleep worse than usual.
 
-It is their way of telling us the day has been full of emotions. For a little child, emotions are as big as an adult's, but the ability to manage them is still being built. A day full of stimuli can make falling asleep in the evening harder, cause more frequent night wakings or shorter, more restless naps.
+A day full of stimuli can make falling asleep in the evening harder, and we may notice more frequent night wakings or shorter, more restless daytime naps.
 
-## Why it happens
+We always tell our families: children feel good with predictability. Nothing has to be rigid, of course, but routine helps, it really does. Knowing what happens next makes them feel safe, and during the holidays that "next" changes a little every day: bedtime is later, they sleep in a different place, there are more people around and more noise.
 
-Little children regulate themselves through routines: knowing what comes next helps them feel safe. During the holidays routines change: bedtime is later, they sleep in a different place, there are more people around and more noise. The body is tired, but the head is still full of images and emotions, and falling asleep becomes harder.
+Their body is tired, but their little head is still full of images and emotions. And then there is the excitement: after a day of games, gifts and hugs, in the evening a child may seem more awake and restless just when they are most tired. It happens to everyone, you have done nothing wrong.
 
-Excitement plays its part too. A child who has spent the day among games, presents and hugs can reach the evening overstimulated: it is the moment when, paradoxically, they seem more awake and agitated precisely when they are most tired.
+## What can help, without giving up the holidays
 
-## What can help
+**A few steady points.** Even if times slip, keep the same bedtime gestures: pyjamas, a story, a little song, soft light. These are your small routines, the ones your child recognises wherever they are.
 
-There is no need to give up the holidays: a few small attentions are enough to get through them more calmly.
+**The nap, even a short one.** On full days it is easy to skip it, but an overtired child struggles even more in the evening. Even a shorter rest than usual, in a quiet place, makes a difference.
 
-**Keep a few fixed points.** Even if times slip, keeping the same bedtime gestures, pyjamas, a story, a little song, soft light, helps the child recognise that it is time to sleep, wherever they are.
+**A pause before bedtime.** Low lights, quiet games, cuddles: a calm moment to let go of the day's excitement.
 
-**Protect the nap.** On busy days it is easy to skip it, but a child who is too tired in the evening struggles even more to fall asleep. Even a shorter nap than usual, in a quiet place, makes a difference.
+**Night wakings need welcoming.** If they wake more often or seek more contact, it is normal: they are processing so many new things and looking for the safety of mum and dad. Once the holidays are over, nights usually go back to how they were.
 
-**Create a pause before bedtime.** After an intense day, a calm moment, low lights, quiet games, cuddles, helps release the excitement before going to bed.
+The holidays are a special time to be together, and a few more restless nights are part of the package. With a little patience and your small routines to look after, even little ones' sleep finds its balance.
 
-**Welcome night wakings.** If during the holidays your child wakes more often or seeks more contact, it is normal: they are processing many new things and looking for the safety of mum and dad. Responding calmly and consistently helps them fall back asleep and, once the holidays are over, nights usually return to how they were before.
-
-## A special time, at night too
-
-The holidays are a precious chance to be together, and a few more restless nights are part of the package. With a little patience and a few routines to hold on to, little ones' sleep finds its balance too.
-
-From all of us at I Bambini del Circo Massimo, we wish our families calm holidays, full of light and rest.
+From all the educational team at I Bambini del Circo Massimo, we wish our families serene holidays, full of light and rest.

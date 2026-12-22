@@ -13,26 +13,20 @@ dicembre è un mese speciale anche per i bambini più piccoli. Luci, musiche, pa
 
 Una giornata ricca di stimoli può rendere più difficile l’addormentamento serale e potremmo notare risvegli notturni più frequenti o sonnellini diurni più brevi e irrequieti.
 
-## Perché succede
+Lo diciamo sempre alle nostre famiglie: i bambini con la prevedibilità si trovano bene. Nulla deve essere rigido, ci mancherebbe, ma la routine aiuta, eccome. Sapere cosa succede dopo li fa sentire sicuri, e durante le feste questo “dopo” cambia un po’ ogni giorno: si va a letto più tardi, si dorme in un posto diverso, ci sono più persone intorno e più rumore.
 
-I bambini piccoli si regolano attraverso le routine: sapere cosa succede dopo li aiuta a sentirsi sicuri. Durante le feste le routine cambiano: si va a letto più tardi, si dorme in un posto diverso, ci sono più persone intorno e più rumore. Il corpo è stanco, ma la testa è ancora piena di immagini ed emozioni, e prendere sonno diventa più faticoso.
+Il corpo è stanco, ma la testolina è ancora piena di immagini ed emozioni. E poi c’è l’eccitazione: dopo una giornata tra giochi, regali e abbracci, a sera il bambino può sembrare più sveglio e agitato proprio quando è più stanco. Succede a tutti, non avete sbagliato niente.
 
-Anche l'eccitazione ha il suo peso. Un bambino che ha passato la giornata tra giochi, regali e abbracci può arrivare a sera sovrastimolato: è il momento in cui, paradossalmente, sembra più sveglio e agitato proprio quando è più stanco.
+## Cosa può aiutare, senza rinunciare alle feste
 
-## Cosa può aiutare
+**Qualche punto fermo.** Anche se gli orari slittano, tenete gli stessi gesti della buonanotte: il pigiamino, una storia, una canzoncina, la luce soffusa. Sono le vostre piccole routine, quelle che il bambino riconosce ovunque si trovi.
 
-Non serve rinunciare alle feste: bastano alcune piccole attenzioni per attraversarle con più serenità.
+**Il sonnellino, anche breve.** Nelle giornate piene è facile saltarlo, ma un bambino troppo stanco la sera fatica ancora di più. Anche un riposino più corto del solito, in un posto tranquillo, fa la differenza.
 
-**Mantenere qualche punto fermo.** Anche se gli orari slittano, conservare gli stessi gesti della buonanotte, il pigiamino, una storia, una canzoncina, la luce soffusa, aiuta il bambino a riconoscere che è il momento di dormire, ovunque si trovi.
+**Una pausa prima della nanna.** Luci basse, giochi tranquilli, coccole: un momento calmo per scaricare l’eccitazione della giornata.
 
-**Proteggere il sonnellino.** Nelle giornate piene è facile saltarlo, ma un bambino troppo stanco la sera fatica ancora di più ad addormentarsi. Anche un riposino più breve del solito, in un posto tranquillo, fa la differenza.
+**I risvegli vanno accolti.** Se si sveglia più spesso o cerca più contatto, è normale: sta elaborando tante novità e cerca la sicurezza di mamma e papà. Passate le feste, le notti tornano di solito come prima.
 
-**Creare una pausa prima della nanna.** Dopo una giornata intensa, un momento calmo, luci basse, giochi tranquilli, coccole, aiuta a scaricare l'eccitazione prima di andare a letto.
-
-**Accogliere i risvegli.** Se durante le feste il bambino si sveglia più spesso o cerca più contatto, è normale: sta elaborando tante novità e cerca la sicurezza di mamma e papà. Rispondere con calma e coerenza lo aiuta a riaddormentarsi e, passate le feste, le notti tornano di solito come prima.
-
-## Un tempo speciale, anche di notte
-
-Le feste sono un'occasione preziosa per stare insieme, e qualche notte più movimentata fa parte del pacchetto. Con un po' di pazienza e qualche routine da custodire, anche il sonno dei più piccoli trova il suo equilibrio.
+Le feste sono un tempo speciale per stare insieme, e qualche notte più movimentata fa parte del pacchetto. Con un po’ di pazienza e le vostre piccole routine da custodire, anche il sonno dei più piccoli trova il suo equilibrio.
 
 Da parte di tutto il gruppo educativo de I Bambini del Circo Massimo, auguriamo alle nostre famiglie feste serene, piene di luce e di riposo.
