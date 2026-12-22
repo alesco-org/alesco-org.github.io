@@ -11,7 +11,7 @@ Care famiglie,
 
 dicembre è un mese speciale anche per i bambini più piccoli. Luci, musiche, parenti che arrivano, giornate diverse dal solito: tutto è nuovo, tutto è emozionante. E proprio per questo, durante le feste, molti bimbi dormono peggio del solito.
 
-È il loro modo di dirci che la giornata è stata piena di emozioni. Per un bambino piccolo le emozioni sono grandi quanto quelle di un adulto, ma la capacità di gestirle è ancora in costruzione. Una giornata piena di stimoli può rendere più difficile addormentarsi la sera, provocare risvegli più frequenti o sonnellini più brevi e irrequieti.
+Una giornata ricca di stimoli può rendere più difficile l’addormentamento serale e potremmo notare risvegli notturni più frequenti o sonnellini diurni più brevi e irrequieti.
 
 ## Perché succede
 
