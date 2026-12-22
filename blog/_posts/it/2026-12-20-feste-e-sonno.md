@@ -4,7 +4,7 @@ description: "Luci, parenti e giornate diverse: durante le feste i bambini picco
 author: Ginevra Papini
 image: /blog/images/2026-12-20-feste-e-sonno/copertina.jpg
 image_alt: "Illustrazione di un bambino che dorme sereno con luci di festa e un albero sullo sfondo"
-draft: true
+draft: false
 ---
 
 Care famiglie,

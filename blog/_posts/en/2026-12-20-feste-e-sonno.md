@@ -4,7 +4,7 @@ description: "Lights, relatives and different days: during the holidays, little 
 author: Ginevra Papini
 image: /blog/images/2026-12-20-feste-e-sonno/copertina.jpg
 image_alt: "Illustration of a child sleeping peacefully with festive lights and a tree in the background"
-draft: true
+draft: false
 ---
 
 Dear families,
