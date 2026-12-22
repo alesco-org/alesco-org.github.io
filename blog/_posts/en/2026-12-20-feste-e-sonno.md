@@ -11,7 +11,7 @@ Dear families,
 
 December is a special month for little children too. Lights, music, relatives arriving, days that are different from usual: everything is new, everything is exciting. And for this very reason, during the holidays, many children sleep worse than usual.
 
-It is not a moment of frustration and it does not mean we have done something wrong. For a little child, emotions are as big as an adult's, but the ability to manage them is still being built. A day full of stimuli can make falling asleep in the evening harder, cause more frequent night wakings or shorter, more restless naps.
+It is normal, and it does not mean we have done something wrong. For a little child, emotions are as big as an adult's, but the ability to manage them is still being built. A day full of stimuli can make falling asleep in the evening harder, cause more frequent night wakings or shorter, more restless naps.
 
 ## Why it happens
 
